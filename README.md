@@ -1,6 +1,6 @@
 # AS release downloads
 
-Last successful observation (UTC): **2026-11-27T15:06:11.130604+00:00**
+Last successful observation (UTC): **2026-11-28T14:13:29.185353+00:00**
 
 ![Downloads](downloads.svg)
 
@@ -11,7 +11,7 @@ Last successful observation (UTC): **2026-11-27T15:06:11.130604+00:00**
 | v1.0.0 | Linux | 2 | 655605119 |
 | v1.0.0 | Windows | 3 | 655611108 |
 | v1.0.1 | Linux | 1 | 698949991 |
-| v1.0.1 | Windows | 2 | 698956820 |
+| v1.0.1 | Windows | 4 | 698956820 |
 
 Counts include own/repeated/automated downloads, not unique people or active users.
 Only the two named application archives count; dependency sources, drafts and prereleases do not.
