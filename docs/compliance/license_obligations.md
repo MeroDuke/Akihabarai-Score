@@ -21,7 +21,7 @@ Status meanings:
 | --- | --- | --- | --- |
 | Akihabarai Score | GPL-3.0-only | compatible | Ship the complete GPLv3 license and corresponding source with releases. |
 | PyQt6 6.11.0 community edition | GPL-3.0-only | compatible | Ship the GPLv3 text, notices, and the verified corresponding-source archive with tagged releases. |
-| PyQt6-sip 13.11.1 | BSD-2-Clause | compatible | Preserve copyright and license text. |
+| PyQt6-sip 13.13.1 | BSD-2-Clause | compatible | Preserve copyright and license text. |
 | CPython 3.11 runtime | PSF license stack | compatible | Ship the applicable Python license text with binary distributions. |
 | Requests 2.34.2 | Apache-2.0 | compatible | Ship the Apache-2.0 license and Requests NOTICE. Mark material modifications if made. |
 | certifi 2026.7.22 | MPL-2.0 | compatible | Ship the MPL-2.0 text and retain notices for distributed certifi material. Make modified MPL-covered files available in source form if they are changed. |

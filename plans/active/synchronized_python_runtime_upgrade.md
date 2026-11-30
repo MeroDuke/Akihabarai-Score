@@ -164,6 +164,22 @@ nem bizonyított.
 
 ## Megvalósítási napló
 
+A Tier Board reflow javítása a frissített sip 13.13.1 és MarkupSafe 3.0.4
+lockokra épül. Átméretezésnél a kártyák Qt-szülője változatlan marad;
+a regressziós teszt az új tördelést és a szülőváltás hiányát is ellenőrzi.
+A korábbi Linux segfault megszűnését ismételt Linux CI igazolhatja.
+
+2026-11-30: külön `feature/1.1.0/python315-dependencies` ág a `16bb55c`
+release-alapból. Csak sip 13.13.1 és MarkupSafe 3.0.4 lockolása, runtime-leltár
+és aktuális compliance-leírások összehangolása. A sip wheel BSD-2-Clause
+metaadata/licencfájlja ellenőrzött; történeti 0.23.0 audit nem átírva.
+Új lockkal Python 3.15 teljes offscreen regresszió **659 passed in 30.87s**,
+installed-lock/SBOM validáció sikeres. Python/Ubuntu CI-pin még nem változott.
+Párhuzamosan a release `46417668824` Linux-CI-je a régi függőségekkel
+segfaultolt a `TierBoardWidget._refresh_tier_row` hívásnál, pytest-qt esemény-
+feldolgozás közben. Ez nem a dependency-ág eredménye; az ok még nem bizonyított,
+nem tekintjük a függőségfrissítéssel automatikusan javítottnak.
+
 2026-11-30: a `703ccaa` supervisor-javítás feature-CI-je sikeres:
 [Windows](https://github.com/MeroDuke/Akihabarai-Score/actions/runs/46416681426),
 [Linux](https://github.com/MeroDuke/Akihabarai-Score/actions/runs/46416681653).

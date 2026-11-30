@@ -10,10 +10,11 @@ Akihabarai Score distributes its desktop application as a PyInstaller
 | Akihabarai Score | 1.0.0 release line | `GPL-3.0-only` |
 | PyQt6 | 6.11.0 | `GPL-3.0-only` package metadata and license |
 | PyQt6-Qt6 | 6.11.1 | LGPLv3 package license |
-| PyQt6-sip | 13.11.1 | BSD-2-Clause |
+| PyQt6-sip | 13.13.1 | BSD-2-Clause |
 
 The release lock therefore combines PyQt6 6.11.0 with PyQt6-Qt6 6.11.1 and
-PyQt6-sip 13.11.1.
+PyQt6-sip 13.13.1 (1.1.0 dependency preparation). The previous release used
+13.11.1; the new wheel's metadata and included LICENSE retain BSD-2-Clause.
 
 LGPLv3 consists of GPLv3 plus additional permissions. The GNU license
 compatibility guidance permits LGPLv3 code to be combined with and conveyed as

@@ -1,5 +1,5 @@
 import pytest
-from PyQt6.QtCore import QEvent, QPoint, Qt
+from PyQt6.QtCore import QEvent, QObject, QPoint, Qt
 from PyQt6.QtGui import QColor, QPixmap
 from PyQt6.QtWidgets import QApplication, QLabel
 
@@ -689,6 +689,17 @@ def test_resize_reflows_existing_cards_when_more_columns_fit(tier_board, qtbot):
     for index in range(6):
         assert tier_board.add_saved_entry(f"Anime {index}", 5.0, "C") is True
 
+    class ParentChanges(QObject):
+        def eventFilter(self, watched, event):
+            if event.type() == QEvent.Type.ParentChange:
+                changes.append(watched.parentWidget())
+            return False
+
+    changes = []
+    watcher = ParentChanges(tier_board)
+    card = tier_board.rows["C"].itemAt(0).widget()
+    card.installEventFilter(watcher)
+
     tier_board.resize(420, 520)
     qtbot.waitUntil(
         lambda: tier_board._rendered_cards_per_row.get("C") == 2,
@@ -708,6 +719,7 @@ def test_resize_reflows_existing_cards_when_more_columns_fit(tier_board, qtbot):
         for index in range(tier_board.rows["C"].count())
     ]
 
+    assert changes == [], "Reflow must not detach or reparent existing cards"
     assert narrow_positions == [(0, 0), (0, 1), (1, 0), (1, 1), (2, 0), (2, 1)]
     assert wide_positions == [(0, 0), (0, 1), (0, 2), (0, 3), (0, 4), (0, 5)]
 
