@@ -185,3 +185,41 @@ def test_windows_native_fatal_fault_creates_minidump_in_isolated_process(tmp_pat
     assert dump is not None
     assert dump.stat().st_size > 0
     assert next(tmp_path.glob("diagnostic-buffer-*.tmp")).stat().st_size > 0
+
+
+@pytest.mark.skipif(sys.platform != "win32", reason="Windows process-tree debugging")
+def test_windows_supervisor_captures_delegated_crash_and_preserves_root_exit(tmp_path):
+    crash_script = (
+        "import ctypes,time; k=ctypes.WinDLL('kernel32'); "
+        "k.CreateThread.restype=ctypes.c_void_p; "
+        "k.CreateThread(None,0,None,None,0,None); time.sleep(5)"
+    )
+    # The root waits for a healthy sibling and a crashing delegated process,
+    # then exits with its own code. Neither child's exit may end supervision.
+    parent_script = (
+        "import subprocess,sys; "
+        "subprocess.run([sys.executable,'-c','pass'],check=True); "
+        f"subprocess.run([sys.executable,'-c',{crash_script!r}]); "
+        "sys.exit(17)"
+    )
+    result = launcher.supervise_windows_process(
+        [sys.executable, "-c", parent_script],
+        dump_path=tmp_path / "delegated.dmp",
+    )
+    assert result.returncode == 17
+    assert result.exception_code == 0xC0000005
+    assert result.dump_path == tmp_path / "delegated.dmp"
+    assert result.dump_path.stat().st_size > 0
+
+
+@pytest.mark.skipif(sys.platform != "win32", reason="Windows process-tree debugging")
+def test_windows_supervisor_clean_delegation_does_not_create_dump(tmp_path):
+    result = launcher.supervise_windows_process(
+        [sys.executable, "-c",
+         "import subprocess,sys; subprocess.run([sys.executable,'-c','pass'],check=True)"],
+        dump_path=tmp_path / "unexpected.dmp",
+    )
+    assert result.returncode == 0
+    assert result.exception_code is None
+    assert result.dump_path is None
+    assert not (tmp_path / "unexpected.dmp").exists()

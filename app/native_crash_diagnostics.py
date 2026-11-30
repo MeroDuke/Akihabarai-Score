@@ -10,7 +10,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 
-DEBUG_ONLY_THIS_PROCESS = 0x00000002
+DEBUG_PROCESS = 0x00000001
 EXCEPTION_DEBUG_EVENT = 1
 CREATE_THREAD_DEBUG_EVENT = 2
 CREATE_PROCESS_DEBUG_EVENT = 3
@@ -206,7 +206,7 @@ def supervise_windows_process(
     dump_path: Path,
     environment: dict[str, str] | None = None,
 ) -> SupervisedProcessResult:
-    """Run a Windows child under the debug API and dump second-chance faults."""
+    """Supervise the launched process tree, including interpreter redirectors."""
     if sys.platform != "win32":
         raise RuntimeError("Windows crash supervision is only available on Windows")
 
@@ -225,9 +225,11 @@ def supervise_windows_process(
     process = subprocess.Popen(
         command,
         env=child_environment,
-        creationflags=DEBUG_ONLY_THIS_PROCESS,
+        # Windows venv launchers delegate to a second Python process. Watching
+        # only the redirector loses the actual interpreter's fatal exception.
+        creationflags=DEBUG_PROCESS,
     )
-    process_handle = None
+    process_handles = {}
     exception_code = None
     written_dump = None
     exit_code = 1
@@ -242,7 +244,7 @@ def supervise_windows_process(
         continue_status = DBG_CONTINUE
         code = event.dwDebugEventCode
         if code == CREATE_PROCESS_DEBUG_EVENT:
-            process_handle = event.CreateProcessInfo.hProcess
+            process_handles[event.dwProcessId] = event.CreateProcessInfo.hProcess
             for handle in (event.CreateProcessInfo.hFile, event.CreateProcessInfo.hThread):
                 if handle:
                     kernel32.CloseHandle(handle)
@@ -256,22 +258,25 @@ def supervise_windows_process(
             continue_status = DBG_EXCEPTION_NOT_HANDLED
             if not event.Exception.dwFirstChance:
                 exception_code = int(event.Exception.ExceptionRecord.ExceptionCode)
+                process_handle = process_handles.get(event.dwProcessId)
                 if process_handle and _write_windows_minidump(
                     process_handle, event.dwProcessId, dump_path
                 ):
                     written_dump = dump_path
         elif code == EXIT_PROCESS_DEBUG_EVENT:
-            exit_code = int(event.ExitProcess.dwExitCode)
+            if event.dwProcessId == process.pid:
+                exit_code = int(event.ExitProcess.dwExitCode)
+            process_handle = process_handles.pop(event.dwProcessId, None)
+            if process_handle:
+                kernel32.CloseHandle(process_handle)
 
         kernel32.ContinueDebugEvent(
             event.dwProcessId, event.dwThreadId, continue_status
         )
-        if code == EXIT_PROCESS_DEBUG_EVENT:
+        if code == EXIT_PROCESS_DEBUG_EVENT and not process_handles:
             break
 
     process.wait(timeout=5)
-    if process_handle:
-        kernel32.CloseHandle(process_handle)
     return SupervisedProcessResult(exit_code, exception_code, written_dump)
 
 

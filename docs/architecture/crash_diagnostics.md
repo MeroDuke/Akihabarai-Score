@@ -50,6 +50,14 @@ nem kezelt natív exception esetén a supervisor a Microsoft `DbgHelp`
 megszűnik. Ez követi azt az ajánlást, hogy az instabil célfolyamat helyett külön
 folyamat írja a dumpot:
 
+A felügyelet `DEBUG_PROCESS` módban a delegált folyamatokat is követi: a
+Windows venv-indító nem feltétlenül maga az interpreter. A process handle-ek
+PID szerint külön kezeltek; a dump a hibázó folyamatról készül. Egy gyermek
+kilépése nem állítja le a többi folyamat figyelését, a visszatérési kód a
+gyökérfolyamaté. Tiszta folyamatfa-kilépés nem hoz létre dumpot. A közös dump-
+cél több egymást követő natív hiba esetén a legutolsó sikeresen írt dumpot
+őrzi, nem folyamatonkénti dump-archívumot.
+
 - [MiniDumpWriteDump dokumentáció](https://learn.microsoft.com/windows/win32/api/minidumpapiset/nf-minidumpapiset-minidumpwritedump)
 - [Minidump files](https://learn.microsoft.com/windows/win32/debug/minidump-files)
 
