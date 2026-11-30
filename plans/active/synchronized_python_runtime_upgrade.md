@@ -164,6 +164,11 @@ nem bizonyított.
 
 ## Megvalósítási napló
 
+2026-11-30: a tulajdonos jóváhagyásával az `ed9de40` Tier Board-javítás
+és az alapjául szolgáló `80d5d50` lockfrissítés integrálva a `release/1.1.0`
+ágba. A fix commit Windows- és Linux-CI-je sikeres. A CI Python- és
+Ubuntu-baseline-ja egyelőre változatlan.
+
 A Tier Board reflow javítása a frissített sip 13.13.1 és MarkupSafe 3.0.4
 lockokra épül. Átméretezésnél a kártyák Qt-szülője változatlan marad;
 a regressziós teszt az új tördelést és a szülőváltás hiányát is ellenőrzi.
