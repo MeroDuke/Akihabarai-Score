@@ -146,6 +146,11 @@ Bizonyíték: [publikálási rekord](docs/validation/release_1_0_1_publication.m
 
 ## 1.1.0 — Quality of Life
 
+Integrációs ág: `release/1.1.0`, tulajdonosi jóváhagyással 2026-11-30-án a
+friss stabil mainből létrehozva. A fejlesztési ágak innen nyílnak és ide
+kerülnek vissza; végleges verzióemelés csak a release-előkészítés része.
+Main-merge és kiadás külön jóváhagyással történhet, most egyik sem indult.
+
 A környezetfrissítés javasolt célablaka 2026 december–2027 január; ez nem
 merev kiadási határidő. A támogatási és kompatibilitási ellenőrzés miatt ez a
 karbantartás megelőzi a korábban késő tavaszra tervezett fejlesztéseket.
@@ -156,6 +161,12 @@ karbantartás megelőzi a korábban késő tavaszra tervezett fejlesztéseket.
   Score, webprojekt és fejlesztői PC összehangolt frissítése; Ubuntu 26.04 CI,
   fejlesztői eszközök bekötése és a régi helyi Pythonok ellenőrzött eltávolítása.
   A webprojekt saját repositoryban és saját kiadásban változik.
+  A 2026-11-30-i read-only felmérés és a kapuzott
+  [végrehajtási checklist](plans/active/release_1_1_0_execution_checklist.md)
+  elkészült. Python 3.15.2 céljelölt; Windows toolchain és Linux ABI/runtime
+  kompatibilitás még bizonyítandó. A VM SSH-elérése helyreállt, host és web health
+  ellenőrizve; a konténer runtime/digest leltár Docker-jogosultságra vár.
+  Migráció nem indult.
 
 Az `1.1.0` további scope-ja nincs előre kitöltve. Új elem csak külön
 tulajdonosi elfogadással kerülhet a release-be.

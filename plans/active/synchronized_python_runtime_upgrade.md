@@ -6,7 +6,7 @@
 - Type: `reliability`
 - Priority: `medium`
 - Created: `2026-09-29`
-- Last reviewed: `2026-10-19`
+- Last reviewed: `2026-11-30`
 - Roadmap: [`ROADMAP.md`](../../ROADMAP.md)
 
 ## Probléma
@@ -76,6 +76,12 @@ teszteszközök és mindkét projekt összes runtime-függőségének kompatibil
 migrációkor külön ellenőrizni kell.
 
 ## Tervezett megoldás
+
+Részletes, kapuzott végrehajtási sorrend és a 2026-11-30-i read-only felmérés:
+[1.1.0 migrációs checklist](release_1_1_0_execution_checklist.md).
+A terv továbbra is `accepted`: a felmérés nem implementáció, telepítés,
+eltávolítás, VM-deployment vagy release-engedély. A checklist jelenlegi
+céljelöltje Python 3.15.2 (standard, GIL-es x64); végrehajtáskor újraellenőrzendő.
 
 1. A végrehajtáskor újra meghatározzuk a legfrissebb stabil CPython-kiadást és
    ellenőrizzük a függőségi támogatást.
@@ -157,4 +163,18 @@ nem bizonyított.
 | 2026-10-19 | A PC eszközbekötése és a régi Pythonok végső eltávolítása a scope része. | Nem elég a repositoryk verziószámait átírni; működő és rendezett fejlesztői gép is szükséges. |
 
 ## Megvalósítási napló
-Még nem indult el.
+
+2026-11-30: tulajdonosi jóváhagyással létrejött a `release/1.1.0` integrációs
+ág a friss stabil mainből (`0503239`). A fejlesztési ágak innen nyílnak és
+ide integrálódnak. A végleges 1.1.0 verzió csak release-előkészítéskor kerül
+be; main-merge és publikálás külön jóváhagyás marad. A terv `accepted`,
+runtime-implementáció még nem indult.
+
+2026-11-30: read-only repo-/PC-felmérés és hivatalos kiadási források
+ellenőrzése kész; részletek a kapcsolt checklistben. A kezdeti timeout után
+az SSH-alias a tulajdonos által megadott új DHCP-címre frissítve, a hostkey
+igazolva; Debian 13.6, host Python 3.13.5, Compose 5.4.0, aktív Docker service
+és válaszoló web health endpointok ellenőrizve. Docker socket-jogosultság
+hiányában a konténer Pythonja, aktív image-digestje és az Engine-verzió még
+nem igazolt. Implementáció nem indult, alkalmazás-runtime és telepítések
+nem változtak; kizárólag a helyi SSH-kapcsolat konfigurációja frissült.

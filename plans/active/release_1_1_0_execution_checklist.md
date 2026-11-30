@@ -1,0 +1,180 @@
+# 1.1.0 környezetfrissítés — végrehajtási checklist
+
+- Parent plan: [PLAN-011](synchronized_python_runtime_upgrade.md)
+- Status: előkészítési felmérés kész, végrehajtás nem indult
+- Target release: `1.1.0` (Score); a webprojekt saját kiadása külön döntés
+- Created / Last reviewed: `2026-11-30`
+- Roadmap: [ROADMAP.md](../../ROADMAP.md)
+
+Ez a PLAN-011 végrehajtási melléklete, nem új feature vagy önálló terv.
+A checkboxok végrehajtási bizonyítékot jelentenek, nem puszta szándékot.
+Nincs telepítés, törlés, kód-/CI-változtatás vagy deployment ebben a felmérésben.
+
+## 1. Ellenőrzött kiinduló állapot — 2026-11-30
+
+| Terület | Megfigyelt állapot | Bizonyíték / korlát |
+| --- | --- | --- |
+| Score | `main`, `0503239`, app 1.0.1, tiszta worktree | pyproject és git |
+| Score helyi Python | 3.11.9, globális telepítés, nem venv | `sys.prefix == sys.base_prefix` |
+| Másik helyi Python | 3.10.5 x64 | `py -0p`, `py -3.10 --version` |
+| Parancsfeloldás | python és pip a Python311 telepítésre, py a Windows launcherre mutat | `Get-Command` |
+| Score CI | Python 3.11.9; Linux Ubuntu 24.04 | mindkét build + download-metrics workflow |
+| Score runtime lock | PyQt6 6.11.0, Qt 6.11.1, sip 13.11.1, requests 2.34.2 | requirements-release.txt; helyi verziók egyeznek |
+| Build/test lock | PyInstaller 6.21.0, hooks 2026.6, pytest 9.1.1; pip 26.2 és setuptools 79.0.1 külön a CI-ben | requirements-build.txt és workflow-k |
+| Web checkout | `D:\Akihabarai-Konyvespolc-Weboldal`, main, `8285f63`, tiszta | csak olvasva; nincs módosítás |
+| Web runtime | `python:3.13-alpine`, digest `399babc8b49529dabfd9c922f2b5eea81d611e4512e3ed250d75bd2e7683f4b0` | Dockerfile; nem bizonyítja a tényleges deploymentet |
+| Web függőségek | FastAPI 0.141.1, uvicorn 0.52.1, pydantic 2.13.4 / core 2.46.4 | backend requirements és lock |
+| Web CI | Python 3.13, ubuntu-latest; külön frontend/browser/container jobok | quality.yml, container-image.yml |
+| VM host | Debian 13.6 (trixie), Python 3.13.5 | működő, szigorú hostkey-ellenőrzésű SSH |
+| Docker / Compose | Docker service aktív; Compose v5.4.0 | systemctl és compose version; Engine-verzió nem olvasható |
+| Futó web health | helyi 8080 porton `/healthz`: ok; `/api/health`: status ok, service akihabarai-konyvespolc, apiVersion 0.1 | SSH-n futtatott curl; nem teljes UI- vagy LAN-teszt |
+| Konténer runtime / image | még nem igazolt | docker API permission denied; nincs Engine-verzió, aktív digest vagy konténeren belüli Python-bizonyíték |
+| VS Code / venv-ek | teljes leltár még nincs | a célzott fájlkeresés nem talált projektbeállítást; ez nem bizonyítja, hogy nincs máshol |
+
+A Debian host Pythonját nem cseréljük. A web runtime konténeres;
+a host Python 3.13.5 verziója most igazolt, de nem azonos a konténer
+Python-verziójával. A user-szintű csomagok régi leírása nem teljes aktuális
+leltár. Más helyi projektek fogyasztói sem felmértek.
+
+### VM-kapcsolat helyreállítása
+
+Az `akihabarai-vm` Windows OpenSSH-alias frissítve, a VM termináljában
+ellenőrzött ED25519-ujjlenyomat egyezik a korábban megbízható kulccsal.
+A kapcsolódás `BatchMode=yes`, `StrictHostKeyChecking=yes` mellett sikeres.
+Az aktuális IP kizárólag a helyi SSH-konfigurációban marad, nem a repositoryban.
+Nem történt hostkey-ellenőrzés megkerülése, sudo vagy VM-szolgáltatásmódosítás.
+A jelenlegi SSH-user nem tagja a docker csoportnak; a Docker sockethez
+hozzáférést nem bővítettük. A docker csoportba felvétel nem szükséges automatikus
+következő lépés: előbb jóváhagyott, célzott read-only ellenőrzési mód kell.
+
+## 2. Céljelöltek és kötelező döntési kapuk
+
+- A hivatalos [Python kiadási lista](https://www.python.org/downloads/source/)
+  és [3.15.2 release](https://www.python.org/downloads/release/python-3152/)
+  alapján a mostani jelölt **3.15.2**. Ez nem végleges lock: a tényleges
+  migráció napján a legfrissebb stabil 3.15.x-et újra ellenőrizzük.
+- Standard GIL-es x64 CPython; free-threaded, prerelease, ARM és ABI-váltási
+  kísérlet nem scope. Azonos feature-vonal a két projektben; eltérő patch
+  csak dokumentált kompatibilitási indokkal és tulajdonosi döntéssel.
+- [Ubuntu 26.04 runner GA](https://github.com/actions/runner-images/issues/14747):
+  explicit `ubuntu-26.04` a cél, nem mozgó `ubuntu-latest`.
+- **Linux kapu:** a jelenlegi termékszerződés Ubuntu 24.04 x64. Újabb buildhost
+  glibc/ABI-követelménye nem maradhat rejtett. Megvizsgálandó a 26.04 CI-host
+  mellett megőrzött 24.04 buildkörnyezet, külön 24.04 runtime smoke-kal.
+  Ha csak 26.04 minimum mellett működik, az támogatásszűkítés: külön owner-
+  döntés kell, nem automatikus következmény. A Debian VM-próba ezt nem helyettesíti.
+- **Windows kapu:** a [PyInstaller changelog](https://www.pyinstaller.org/en/latest/CHANGES.html)
+  2026-11-30-i állapotában a Python 3.15 `python3t.dll` / `abi3.abi3t`
+  gyűjtési javítás még „Next Release” alatt van. A PyPI-n elérhető legfrissebb
+  kiadás 6.22.3, a lock 6.21.0. Nem állítjuk, hogy a javítás kiadott vagy
+  nálunk biztosan szükséges; a választott PyQt/sip wheel-ekkel külön EXE-próba
+  szükséges. Nem oldjuk fel a kaput nem kiadott toolchain vak használatával.
+- A PyPI-metaadat szerint most PyQt6 6.12.1, sip 13.13.1 és pydantic_core
+  2.50.5 érhető el; siphez van cp315 Windows/Linux, core-hoz musllinux x64
+  wheel is. Ez nem a jelenlegi lockok kompatibilitási bizonyítéka. Abi3 és
+  pure-Python wheel is lehet megfelelő; a cp315 fájlnév hiánya önmagában nem hiba.
+  A teljes függőségi gráfot célplatformon kell feloldani és importálni.
+
+## 3. Végrehajtási sorrend és kilépési feltételek
+
+### A — Baseline és visszaállási pont, minden változtatás előtt
+
+- [x] Score/web repository és a PC alap Pythonjainak read-only felmérése.
+- [ ] Friss git/CI-állapot, Score v1.0.1 csomag és SHA-256, web aktív és utolsó
+  működő image-digest, valamint deployment-állapot biztonságos rögzítése.
+- [ ] PC Python/PATH/launcher/VS Code/venv/ütemezett feladatok fogyasztói leltára;
+  más projektek ellenőrzése csak egyeztetett könyvtárakban, titkok kiolvasása nélkül.
+- [x] VM SSH-elérés és hostkey igazolva; host OS/Python, Compose és Docker
+  szolgáltatásállapot ellenőrizve; web liveness/API-health válaszol.
+- [ ] Jóváhagyott hozzáféréssel Docker Engine, aktív/utolsó működő image-digest,
+  konténer Python/Alpine/OpenSSL és telepített backend-függőségek leltára.
+  A teljes docker inspect és .env/credential tartalom kiolvasása nem szükséges;
+  csak célzott mezők, titkok nélkül. Jelenleg socket-jogosultság hiányzik.
+- [ ] Jelenlegi Score offscreen teljes regresszió és web saját baseline tesztjei.
+
+### B — Scope és kompatibilitási próba
+
+- [ ] Tulajdonossal kiválasztott pontos Python/toolchain és Linux runtime-stratégia.
+- [x] A tulajdonos jóváhagyásával a friss `main` (`0503239`) alapján létrejött
+  a `release/1.1.0` integrációs ág; az előkészítő dokumentáció ezen folytatódik.
+- [ ] Implementációhoz ebből nyílik majd a
+  `feature/1.1.0/python-runtime-upgrade`; mainen nincs runtime-fejlesztés.
+  A Linux-rész külön release-feature ágra is bontható, csak a Python-rész
+  release-integrációja után. A web saját repositoryszabályai és jóváhagyása szerint indul.
+- [ ] Jóváhagyott side-by-side új Python telepítése; a globális alapértelmezés
+  és a régi Pythonok még változatlanok. Külön új Score venv, külön webes
+  tesztkörnyezet; régi venvet nem alakítunk helyben új interpreterré.
+- [ ] Teljes dependency resolve és `python -m pip check`, QtCore/Gui/Widgets,
+  HTTPS/SSL, PyInstaller, FastAPI/pydantic import az adott célkörnyezetben.
+  Windows, Linux glibc és Alpine musl bizonyíték külön szükséges.
+- [ ] Hiányzó wheel vagy DLL-hiba esetén megállás és tervpontosítás;
+  nincs véletlen source-build, timeoutemelés vagy tesztkikapcsolás.
+
+### C — Score implementáció és platformbizonyíték
+
+- [ ] Minimum szükséges dependency-frissítések és lockok, pyproject deklarált
+  Python-támogatása, minden Python-pin (a metrikaworkflow is), tooling pin-ek.
+  Nem állítunk támogatottnak régi Pythont pusztán a régi `>=3.11` alapján.
+- [ ] SBOM generálás és installed-lock validáció; runtime/source manifestek,
+  forrásarchívumok/hash-ek, licenc/notices és Windows runtime provenance
+  felülvizsgálata. Történeti baseline-bizonyítékot nem írunk át új mérésnek.
+- [ ] Ubuntu csomaglista, spec/audit és portable validator felülvizsgálata;
+  a támogatott runtime-hoz helyes fájlnevek, csomagolás és dokumentáció.
+- [ ] Teljes `QT_QPA_PLATFORM=offscreen` pytest, köztük a teljes felhasználói
+  workflow-k; a régi tesztszám nem célérték, a tesztkészlet nem szűkülhet.
+- [ ] Windows/Linux onefile build, portable/legal validáció, startup-readiness
+  és mesterséges natív crash teszt. Windows három indulás, változatlan 15 s
+  kapu; a supervisor és crash-evidence nem kerülhető meg.
+- [ ] Új környezetben ellenőrizhető import-/startup workflow regresszió helyben
+  a push előtt; utána platform-CI. Valódi AniList helyett mock/fake a CI-ben.
+- [ ] Kézi csomagpróba: HU/EN, pontozás/profilmix, Online/Offline, kártyák,
+  szerkesztés, képexport, másolás, mixed-DPI és táblázatstabilitás.
+
+### D — Webprojekt külön változtatása
+
+- [ ] Saját célverzió/scope és branch jóváhagyása; nincs Score-integráció vagy
+  frontend stack-váltás e karbantartás ürügyén. Node-frissítés nem automatikus scope.
+- [ ] Backend dependency/test lock, Python CI és Docker base tag + ellenőrzött
+  digest összehangolása. `pydantic_core` Alpine/musl külön kapu.
+- [ ] Backend coverage, frontend/browser tesztek, konténer build és nem-root
+  startup; `/`, `/score`, `/api/health`, `/healthz` és Docker health ellenőrzés.
+- [ ] Saját CI zöld, majd külön jóváhagyott explicit digestes VM-próba és LAN
+  kézi elérés. A CI nem deployol SSH-val, nincs `latest`-re támaszkodás.
+
+### E — PC végleges átállítása, utolsó lépésként
+
+- [ ] Új VS Code interpreterek, venv-ek és indítók bekötése; friss terminálban
+  `python --version`, `py -0p`, `python -m pip --version`, `sys.executable`
+  és `Get-Command` ellenőrzés. A pip ugyanahhoz az interpreterhez tartozzon.
+- [ ] Mindkét projekt és minden feltárt régi-Python-fogyasztó igazoltan működik.
+- [ ] Régi 3.10/3.11 eltávolítás előtt pontos uninstall-célok és visszaállás
+  tulajdonosi jóváhagyása. Nem törlünk kézzel általános Python-könyvtárakat.
+- [ ] Eltávolítás után új terminál/VS Code és ismételt projektindítás;
+  Python311-be mutató elavult PATH/launcher/indító nem marad.
+
+### F — Integráció és lezárás
+
+- [ ] Feature-szintű helyi tesztek és CI után owner által jóváhagyott integráció
+  a release ágba; ott ismét teljes releváns regresszió és platform-CI.
+- [ ] Konkrét commitok, verziók/digestek, teszt- és buildriportok, kézi átvétel
+  a PLAN-011-ben rögzítve. Következő minor terve: meglévő 1.2.0 onboarding.
+- [ ] Csak release-előkészítéskor végleges 1.1.0 verzió; changelog addig
+  Unreleased. Main-merge/push, tag, release és web deployment külön engedély.
+
+## 4. Megállás és visszaállítás
+
+Baseline teszthiba esetén előbb annak oka tisztázandó. Python/wheel/toolchain
+inkompatibilitásnál a régi környezet és kiadott csomag marad használható;
+nem választunk csendben régebbi célvonalat vagy gyengébb Linux-támogatást.
+Webnél az aktív és utolsó működő digest megmarad; rollback külön jóváhagyott
+művelet. PC-n a régi interpreter csak E után távolítható el. Törlés után
+visszaálláshoz újratelepítés és régi lockból új környezet szükséges, nem puszta PATH-csere.
+
+## 5. Következő tulajdonosi döntések
+
+1. A cél Python pontos verziója a végrehajtás napján és a Windows toolchain kapu.
+2. Ubuntu 24.04 runtime megőrzése 26.04 CI-host mellett, vagy külön jóváhagyott
+   minimumváltás. Az előbbi a kompatibilitást őrző első vizsgálandó út.
+3. Webprojektes kiadás és deployment időpontja; jóváhagyott Docker read-only
+   ellenőrzés a hiányzó konténer/runtime/digest bizonyítékhoz.
+4. PC telepítési/eltávolítási időablak és más Python-fogyasztók vizsgálati köre.
