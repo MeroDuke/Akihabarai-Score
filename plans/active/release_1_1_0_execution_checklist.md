@@ -1,14 +1,23 @@
 # 1.1.0 környezetfrissítés — végrehajtási checklist
 
 - Parent plan: [PLAN-011](synchronized_python_runtime_upgrade.md)
-- Status: előkészítési felmérés kész, végrehajtás nem indult
+- Status: végrehajtás megkezdve; baseline és dependency-probe kész
 - Target release: `1.1.0` (Score); a webprojekt saját kiadása külön döntés
 - Created / Last reviewed: `2026-11-30`
 - Roadmap: [ROADMAP.md](../../ROADMAP.md)
 
 Ez a PLAN-011 végrehajtási melléklete, nem új feature vagy önálló terv.
 A checkboxok végrehajtási bizonyítékot jelentenek, nem puszta szándékot.
-Nincs telepítés, törlés, kód-/CI-változtatás vagy deployment ebben a felmérésben.
+Az első felmérés read-only volt; az alábbi napló már a jóváhagyott ideiglenes
+tesztkörnyezet létrehozását is tartalmazza. Törlés és deployment nem történt.
+
+## Végleges helyi állapot — tulajdonosi követelmény
+
+A folyamat végén egyetlen helyi Python-telepítés és egy globális környezet
+maradhat. A venv-ek csak átmeneti bizonyítási eszközök: eltávolításuk külön
+lezárási feltétel. Függőségütközést nem fedhetünk el véglegesen hátrahagyott
+környezetekkel. A web Docker-runtime-ja nem PC-s tesztvenv, továbbra is külön
+üzemeltetési egység. A régi Pythonokat csak minden fogyasztó igazolása után töröljük.
 
 ## 1. Ellenőrzött kiinduló állapot — 2026-11-30
 
@@ -90,20 +99,24 @@ következő lépés: előbb jóváhagyott, célzott read-only ellenőrzési mód
   konténer Python/Alpine/OpenSSL és telepített backend-függőségek leltára.
   A teljes docker inspect és .env/credential tartalom kiolvasása nem szükséges;
   csak célzott mezők, titkok nélkül. Jelenleg socket-jogosultság hiányzik.
-- [ ] Jelenlegi Score offscreen teljes regresszió és web saját baseline tesztjei.
+- [x] Score Python 3.11.9 baseline: **657 passed in 33.90s**, offscreen, 2026-11-30.
+- [ ] Web saját baseline tesztjei.
 
 ### B — Scope és kompatibilitási próba
 
 - [ ] Tulajdonossal kiválasztott pontos Python/toolchain és Linux runtime-stratégia.
 - [x] A tulajdonos jóváhagyásával a friss `main` (`0503239`) alapján létrejött
   a `release/1.1.0` integrációs ág; az előkészítő dokumentáció ezen folytatódik.
-- [ ] Implementációhoz ebből nyílik majd a
-  `feature/1.1.0/python-runtime-upgrade`; mainen nincs runtime-fejlesztés.
+- [x] Megnyílt a `feature/1.1.0/python-runtime-upgrade` a `b8838a7` release-
+  alapból; mainen nincs runtime-fejlesztés.
   A Linux-rész külön release-feature ágra is bontható, csak a Python-rész
   release-integrációja után. A web saját repositoryszabályai és jóváhagyása szerint indul.
-- [ ] Jóváhagyott side-by-side új Python telepítése; a globális alapértelmezés
-  és a régi Pythonok még változatlanok. Külön új Score venv, külön webes
-  tesztkörnyezet; régi venvet nem alakítunk helyben új interpreterré.
+- [x] Python 3.15.2 standard x64 side-by-side telepítve, hivatalos telepítő
+  SHA-256 és érvényes PSF Authenticode-aláírás ellenőrizve. PATH, pip és a régi
+  Pythonok változatlanok. A launcher alapértelmezése helyi `py.ini`-vel
+  átmenetileg 3.11-re rögzítve, hogy az új regisztráció ne váltson váratlanul.
+- [x] Ideiglenes Score venv: `build/runtime-1.1.0/venv`, system-site-packages nélkül.
+- [ ] Webes tesztkörnyezet külön létrehozása; a meglévő runtime még változatlan.
 - [ ] Teljes dependency resolve és `python -m pip check`, QtCore/Gui/Widgets,
   HTTPS/SSL, PyInstaller, FastAPI/pydantic import az adott célkörnyezetben.
   Windows, Linux glibc és Alpine musl bizonyíték külön szükséges.
@@ -151,6 +164,8 @@ következő lépés: előbb jóváhagyott, célzott read-only ellenőrzési mód
   tulajdonosi jóváhagyása. Nem törlünk kézzel általános Python-könyvtárakat.
 - [ ] Eltávolítás után új terminál/VS Code és ismételt projektindítás;
   Python311-be mutató elavult PATH/launcher/indító nem marad.
+- [ ] Ideiglenes venv és tesztanyagok ellenőrzött takarítása; a helyi `py.ini`
+  3.11-rögzítésének rendezése. Végállapot: egy telepítés, egy globális környezet.
 
 ### F — Integráció és lezárás
 
@@ -162,6 +177,55 @@ következő lépés: előbb jóváhagyott, célzott read-only ellenőrzési mód
   Unreleased. Main-merge/push, tag, release és web deployment külön engedély.
 
 ## 4. Megállás és visszaállítás
+
+### Supervisor-javítás — az alábbi korábbi hibamegfigyelés lezárása
+
+A Windows venv redirector `CreateProcess`-szel delegál; a korábbi
+`DEBUG_ONLY_THIS_PROCESS` ezért csak az indítót figyelte.
+[CPython forrás](https://github.com/python/cpython/blob/v3.15.2/PC/venvlauncher.c),
+[Windows process creation flags](https://learn.microsoft.com/en-us/windows/win32/procthread/process-creation-flags).
+A javítás `DEBUG_PROCESS` folyamatfa-követés, PID-enkénti handle-kezeléssel;
+a gyökérfolyamat returncode-ja megmarad. A crashing/healthy delegált gyermek
+és a tiszta kilépés külön regressziót kapott. Teljes offscreen tesztek:
+Python 3.15.2 **659 passed in 34.26s**, Python 3.11.9 **659 passed in 31.68s**.
+A korábbi hibás teszt változatlan elvárással sikeres. Csomagolt és CI-próba
+eredménye még külön rögzítendő. Az EXE első újraépítése a régi tesztfájl
+felülírásánál WinError 5 hibát adott; a javított build külön `fixed-dist` célba készül.
+
+A javított `fixed-dist` build elkészült; friss naplókönyvtáras offscreen
+packaged startup és native crash workflow **PASS** (JSON-ok:
+`build/runtime-1.1.0/fixed-startup.json`, `fixed-native-crash.json`).
+A régi smoke-ból megmaradt, pontos teszt-EXE útvonalra szűrt folyamatokat
+leállítottuk; más felhasználói apphoz nem nyúltunk. CI a feature-push után fut.
+
+### Új interpreteres Windows-próba — 2026-11-30
+
+- Python 3.15.2 standard GIL-es x64, izolált venv. pip 26.2 és setuptools
+  79.0.1 (CI-pin) sikeresen települt. A jelölt csomagok a régi locknak
+  felelnek meg, sip 13.13.1 és MarkupSafe 3.0.4 kivételével.
+- `pip check` és QtCore/Gui/Widgets, SSL, PyInstaller import sikeres.
+- Teljes offscreen regresszió: **656 passed, 1 failed in 32.21s**.
+  A `test_windows_native_fatal_fault_creates_minidump_in_isolated_process`
+  külön ismétlésben is elbukik: a venv Python-indítón keresztül felügyelt
+  folyamat access violationnel kilép, de a supervisor nem kap második esélyű
+  kivételeseményt/dumpot. Ugyanaz az új base interpreter közvetlenül felügyelve
+  helyes `0xC0000005` kódot és dumpot ad. Az indító/delegálás út külön vizsgálandó;
+  a tesztet nem hagyjuk ki és nem állítjuk teljesen zöldnek a migrációt.
+- A meglévő spec alapján PyInstaller 6.21.0-val külön onefile EXE épült;
+  offscreen packaged readiness és packaged native crash workflow **PASS**.
+  Ez egy helyi startup-próba, nem három CI-futás vagy kézi GUI-átvétel.
+- Helyi anyagok: `build/runtime-1.1.0/` (installer/log, venv, pyinstaller,
+  dist, startup.json, native-crash.json). A korábbi dist csomag nem felülírt.
+- Következő kapu: a venv-es supervisor regresszió oka és javítása, majd teljes
+  tesztismétlés. A repo lockok és CI még nem frissültek, nincs migrációs CI-push.
+
+Első Windows x64 Python 3.15 binary-only pip dry-run: a régi lockban sip
+13.11.1 és MarkupSafe 3.0.3 nem oldható fel. Memóriabeli jelöltcserével sip
+13.13.1 és MarkupSafe 3.0.4 mellett a teljes készlet feloldható, a többi
+lock megtartásával. Ez elérhetőségi próba, nem működési bizonyíték; Qt/PyQt
+frissítés szükségességét nem igazolja. A CI setuptools-pinjét külön vizsgáljuk.
+Következő lépés az izolált interpreter és toolchain-próba, a régi globális
+környezet érintése nélkül. A Linux- és webkapuk továbbra is nyitottak.
 
 Baseline teszthiba esetén előbb annak oka tisztázandó. Python/wheel/toolchain
 inkompatibilitásnál a régi környezet és kiadott csomag marad használható;

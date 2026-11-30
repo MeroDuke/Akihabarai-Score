@@ -4,6 +4,12 @@ A projekt fontosabb változásainak összefoglalója.
 
 ## [Unreleased]
 
+### Fixed
+
+- A Windows natív crash-supervisor a delegált gyermekfolyamatokat is követi,
+  így a virtuális környezet Python-indítóján keresztül futó interpreter
+  összeomlásáról is készülhet minidump. A gyökérfolyamat kilépési kódja megmarad.
+
 ## [1.0.1] - 2026-11-01
 
 ### Added

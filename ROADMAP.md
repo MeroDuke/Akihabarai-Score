@@ -166,7 +166,13 @@ karbantartás megelőzi a korábban késő tavaszra tervezett fejlesztéseket.
   elkészült. Python 3.15.2 céljelölt; Windows toolchain és Linux ABI/runtime
   kompatibilitás még bizonyítandó. A VM SSH-elérése helyreállt, host és web health
   ellenőrizve; a konténer runtime/digest leltár Docker-jogosultságra vár.
-  Migráció nem indult.
+  A végrehajtás a release-ből nyitott `feature/1.1.0/python-runtime-upgrade`
+  ágon megkezdődött: 657 baseline teszt zöld, az első dependency-probe két
+  szükséges wheel-frissítést azonosított. Az ideiglenes Python 3.15.2 környezet
+  létrejött; a venv-es natív supervisor regresszió javítva, 659 teszt zöld
+  Python 3.15.2 és 3.11.9 alatt. Javított helyi EXE startup/crash PASS, CI még külön kapu;
+  végleges runtime-váltás még nincs.
+  A PC végállapota egy telepítés és egy globális környezet; a venv csak átmeneti.
 
 Az `1.1.0` további scope-ja nincs előre kitöltve. Új elem csak külön
 tulajdonosi elfogadással kerülhet a release-be.

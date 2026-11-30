@@ -1,7 +1,7 @@
 # Szinkronizált Python runtime-frissítés
 
 - Plan ID: `PLAN-011`
-- Status: `accepted`
+- Status: `in-progress`
 - Target release: `1.1.0`
 - Type: `reliability`
 - Priority: `medium`
@@ -79,8 +79,8 @@ migrációkor külön ellenőrizni kell.
 
 Részletes, kapuzott végrehajtási sorrend és a 2026-11-30-i read-only felmérés:
 [1.1.0 migrációs checklist](release_1_1_0_execution_checklist.md).
-A terv továbbra is `accepted`: a felmérés nem implementáció, telepítés,
-eltávolítás, VM-deployment vagy release-engedély. A checklist jelenlegi
+A végrehajtás a tulajdonos kérésére megkezdődött. A korábbi felmérés nem
+telepítési, eltávolítási, VM-deployment vagy release-engedély. A checklist jelenlegi
 céljelöltje Python 3.15.2 (standard, GIL-es x64); végrehajtáskor újraellenőrzendő.
 
 1. A végrehajtáskor újra meghatározzuk a legfrissebb stabil CPython-kiadást és
@@ -163,6 +163,34 @@ nem bizonyított.
 | 2026-10-19 | A PC eszközbekötése és a régi Pythonok végső eltávolítása a scope része. | Nem elég a repositoryk verziószámait átírni; működő és rendezett fejlesztői gép is szükséges. |
 
 ## Megvalósítási napló
+
+2026-11-30: a venv-supervisor hiba javítva: `DEBUG_PROCESS` teljes folyamatfa,
+PID-enkénti process handle, gyökérfolyamat kilépési kódjának megőrzése.
+CPython venvlauncher forrása igazolja a delegált CreateProcess indítást.
+A korábban hibás teszt és két új delegálási regresszió zöld;
+teljes offscreen teszt Python 3.15.2 alatt **659 passed in 34.26s**,
+Python 3.11.9 alatt **659 passed in 31.68s**. A csomagolt újrapróba és CI
+eredménye külön kerül rögzítésre; tesztet nem kapcsoltunk ki.
+
+A javított Python 3.15.2 EXE helyi startup- és natív crash-workflow-ja PASS;
+a minidump és summary létrejött. Feature-CI a zöld lokális próbák után indul.
+
+2026-11-30: tulajdonosi engedéllyel Python 3.15.2 és ideiglenes izolált Score
+venv létrejött, régi globális környezet megtartva. Végállapotként egy helyi
+telepítés és egy globális környezet kötelező; az ideiglenes venv-ek törlendők.
+Importok és pip check sikeres; regresszió 656 passed / 1 failed (venv-es
+Windows natív supervisor), külön EXE-build és packaged startup/crash PASS.
+Részletek és reprodukálható bizonyítékhatár a checklistben; nincs teljes
+zöld migráció, lock/CI-váltás vagy régi interpreter eltávolítás.
+
+2026-11-30: végrehajtás megkezdve; ág `feature/1.1.0/python-runtime-upgrade`,
+a `b8838a7` release-alapból. Python 3.11.9 offscreen baseline:
+**657 passed in 33.90s**. Python 3.15 Windows x64 binary-only dry-runban
+a jelenlegi lock sip 13.11.1-nél, majd MarkupSafe 3.0.3-nál elakad.
+Csak memóriabeli jelöltcserével (sip 13.13.1, MarkupSafe 3.0.4) a teljes
+runtime/build csomagkészlet feloldható. Ez nem interpreteres/EXE-bizonyíték;
+lock, telepítések és CI változatlan. A probe új setuptools-t választott,
+a CI 79.0.1 pinjét külön ellenőrizni kell.
 
 2026-11-30: tulajdonosi jóváhagyással létrejött a `release/1.1.0` integrációs
 ág a friss stabil mainből (`0503239`). A fejlesztési ágak innen nyílnak és
