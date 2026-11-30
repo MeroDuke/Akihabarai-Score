@@ -18,7 +18,7 @@
   "python_packages": [
     {"name": "PyQt6", "version": "6.11.0", "relationship": "direct", "license": "GPL-3.0-only", "status": "confirmed"},
     {"name": "PyQt6-Qt6", "version": "6.11.1", "relationship": "transitive", "license": "LGPL-3.0", "status": "confirmed"},
-    {"name": "PyQt6-sip", "version": "13.11.1", "relationship": "transitive", "license": "BSD-2-Clause", "status": "confirmed"},
+    {"name": "PyQt6-sip", "version": "13.13.1", "relationship": "transitive", "license": "BSD-2-Clause", "status": "confirmed"},
     {"name": "requests", "version": "2.34.2", "relationship": "direct", "license": "Apache-2.0", "status": "confirmed"},
     {"name": "certifi", "version": "2026.7.22", "relationship": "transitive", "license": "MPL-2.0", "status": "confirmed"},
     {"name": "charset-normalizer", "version": "3.4.9", "relationship": "transitive", "license": "MIT", "status": "confirmed"},

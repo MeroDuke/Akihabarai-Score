@@ -2,7 +2,7 @@
 # Keep in sync with compliance/runtime-components.json.
 PyQt6==6.11.0
 PyQt6-Qt6==6.11.1
-PyQt6-sip==13.11.1
+PyQt6-sip==13.13.1
 requests==2.34.2
 certifi==2026.7.22
 charset-normalizer==3.4.9

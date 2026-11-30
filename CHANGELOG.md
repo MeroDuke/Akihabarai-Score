@@ -4,6 +4,11 @@ A projekt fontosabb változásainak összefoglalója.
 
 ## [Unreleased]
 
+### Changed
+
+- Python 3.15 előkészítéséhez PyQt6-sip 13.13.1 és MarkupSafe 3.0.4 függőséglock;
+  a PyQt6 és Qt verziója, valamint a CI Python-baseline-ja egyelőre változatlan.
+
 ### Fixed
 
 - A Windows natív crash-supervisor a delegált gyermekfolyamatokat is követi,

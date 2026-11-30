@@ -174,6 +174,8 @@ karbantartás megelőzi a korábban késő tavaszra tervezett fejlesztéseket.
   kézi 3.15-ös indulás igazolt, supervisor-javítás jóváhagyva a release ágba integrálva;
   végleges runtime-váltás még nincs.
   A PC végállapota egy telepítés és egy globális környezet; a venv csak átmeneti.
+  Külön dependency-előkészítő ágon a sip/MarkupSafe lockok frissülnek;
+  a release Linux-CI Tier Board segfaultja nyitott validációs hiba.
 
 Az `1.1.0` további scope-ja nincs előre kitöltve. Új elem csak külön
 tulajdonosi elfogadással kerülhet a release-be.
