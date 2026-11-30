@@ -164,6 +164,17 @@ nem bizonyított.
 
 ## Megvalósítási napló
 
+2026-11-30: a `703ccaa` supervisor-javítás feature-CI-je sikeres:
+[Windows](https://github.com/MeroDuke/Akihabarai-Score/actions/runs/46416681426),
+[Linux](https://github.com/MeroDuke/Akihabarai-Score/actions/runs/46416681653).
+A tulajdonos a Python 3.15 tesztkörnyezettel VS Code-ból indította az appot,
+sikeres indulást igazolt és jóváhagyta a release-integrációt. A javítás
+`release/1.1.0`-ba merge-elve; ez nem a teljes Python-/Linux-/web-/PC-migráció
+lezárása. Main és alkalmazásverzió változatlan.
+A `276342d` release-merge után teljes Python 3.15 offscreen regresszió:
+**659 passed in 30.45s**, verzióvalidáció sikeres (alkalmazás továbbra is 1.0.1).
+Release-CI a push után külön ellenőrzés.
+
 2026-11-30: a venv-supervisor hiba javítva: `DEBUG_PROCESS` teljes folyamatfa,
 PID-enkénti process handle, gyökérfolyamat kilépési kódjának megőrzése.
 CPython venvlauncher forrása igazolja a delegált CreateProcess indítást.

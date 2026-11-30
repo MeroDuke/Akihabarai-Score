@@ -170,7 +170,8 @@ karbantartás megelőzi a korábban késő tavaszra tervezett fejlesztéseket.
   ágon megkezdődött: 657 baseline teszt zöld, az első dependency-probe két
   szükséges wheel-frissítést azonosított. Az ideiglenes Python 3.15.2 környezet
   létrejött; a venv-es natív supervisor regresszió javítva, 659 teszt zöld
-  Python 3.15.2 és 3.11.9 alatt. Javított helyi EXE startup/crash PASS, CI még külön kapu;
+  Python 3.15.2 és 3.11.9 alatt. Javított helyi EXE startup/crash és feature-CI zöld;
+  kézi 3.15-ös indulás igazolt, supervisor-javítás jóváhagyva a release ágba integrálva;
   végleges runtime-váltás még nincs.
   A PC végállapota egy telepítés és egy globális környezet; a venv csak átmeneti.
 

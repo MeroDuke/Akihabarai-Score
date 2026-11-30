@@ -198,6 +198,11 @@ packaged startup és native crash workflow **PASS** (JSON-ok:
 A régi smoke-ból megmaradt, pontos teszt-EXE útvonalra szűrt folyamatokat
 leállítottuk; más felhasználói apphoz nem nyúltunk. CI a feature-push után fut.
 
+Utólagos bizonyíték: `703ccaa` feature Windows-CI `46416681426` és Linux-CI
+`46416681653` sikeres. A tulajdonos VS Code-ból a 3.15-ös venv launcherével
+indítást igazolt, majd a supervisor-javítás release-integrációját jóváhagyta.
+Ez nem teljes kézi funkcionális átvétel és nem az összes migrációs kapu lezárása.
+
 ### Új interpreteres Windows-próba — 2026-11-30
 
 - Python 3.15.2 standard GIL-es x64, izolált venv. pip 26.2 és setuptools
