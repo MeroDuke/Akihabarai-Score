@@ -164,6 +164,11 @@ nem bizonyított.
 
 ## Megvalósítási napló
 
+A Tier Board reflow javítása a frissített sip 13.13.1 és MarkupSafe 3.0.4
+lockokra épül. Átméretezésnél a kártyák Qt-szülője változatlan marad;
+a regressziós teszt az új tördelést és a szülőváltás hiányát is ellenőrzi.
+A korábbi Linux segfault megszűnését ismételt Linux CI igazolhatja.
+
 2026-11-30: külön `feature/1.1.0/python315-dependencies` ág a `16bb55c`
 release-alapból. Csak sip 13.13.1 és MarkupSafe 3.0.4 lockolása, runtime-leltár
 és aktuális compliance-leírások összehangolása. A sip wheel BSD-2-Clause

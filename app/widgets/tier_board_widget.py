@@ -514,10 +514,9 @@ class TierBoardWidget(QFrame):
         layout = self.rows[tier]
 
         while layout.count():
-            item = layout.takeAt(0)
-            widget = item.widget()
-            if widget is not None:
-                widget.setParent(None)
+            # Keep ownership during reflow; addWidget reparents only when a
+            # card actually moves to another tier.
+            layout.takeAt(0)
 
         entries = list(self.saved_entries_by_tier[tier])
         if self.current_entry is not None and self.current_tier == tier:

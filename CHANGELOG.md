@@ -11,6 +11,9 @@ A projekt fontosabb változásainak összefoglalója.
 
 ### Fixed
 
+- A Tier Board átméretezésekor a kártyák nem válnak átmenetileg önálló
+  ablakokká; csak a rácson belüli helyük változik.
+
 - A Windows natív crash-supervisor a delegált gyermekfolyamatokat is követi,
   így a virtuális környezet Python-indítóján keresztül futó interpreter
   összeomlásáról is készülhet minidump. A gyökérfolyamat kilépési kódja megmarad.
