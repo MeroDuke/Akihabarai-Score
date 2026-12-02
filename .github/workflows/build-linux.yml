@@ -23,29 +23,59 @@ concurrency:
 
 jobs:
   build:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
+    # Keep the packaged app's glibc baseline independent of the runner image.
+    container: ubuntu:24.04
+    defaults:
+      run:
+        shell: bash
     permissions:
-      contents: write
+      contents: read
     env:
       QT_QPA_PLATFORM: offscreen
 
     steps:
+      - name: Bootstrap Ubuntu 24.04 build container
+        run: |
+          . /etc/os-release
+          test "$ID:$VERSION_ID" = ubuntu:24.04
+          apt-get update
+          DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
+            binutils ca-certificates curl git libbz2-1.0 libffi8 liblzma5 libreadline8t64 \
+            libsqlite3-0 libssl3t64 libuuid1 libzstd1 zlib1g
+
       - name: Checkout
         uses: actions/checkout@v7
 
-      - name: Set up Python
-        uses: actions/setup-python@v6
-        with:
-          python-version: "3.15.2"
+      - name: Install Ubuntu 24.04 CPython
+        env:
+          AGENT_TOOLSDIRECTORY: /opt/hostedtoolcache
+        run: |
+          # setup-python would reuse the 26.04 host's mounted tool cache.
+          archive=python-3.15.2-linux-24.04-x64.tar.gz
+          install_dir="$(mktemp -d)"
+          cd "$install_dir"
+          curl --fail --silent --show-error --location --retry 3 \
+            "https://github.com/actions/python-versions/releases/download/3.15.2-40340363276/$archive" \
+            --output "$archive"
+          echo "a945ca657bf4efeac7483c0c82381448d3b651a8d0e49be421c71fd53085cd01  $archive" | sha256sum --check
+          mkdir unpacked
+          tar -xzf "$archive" -C unpacked
+          cd unpacked
+          python_dir="$AGENT_TOOLSDIRECTORY/Python/3.15.2/x64"
+          export LD_LIBRARY_PATH="$python_dir/lib"
+          bash setup.sh
+          "$python_dir/bin/python" -c 'import ssl, sys; assert sys.version_info[:3] == (3, 15, 2); print(ssl.OPENSSL_VERSION)'
+          echo "$python_dir/bin" >> "$GITHUB_PATH"
+          echo "LD_LIBRARY_PATH=$LD_LIBRARY_PATH" >> "$GITHUB_ENV"
 
       - name: Validate release version metadata
         run: python scripts/validate_release_version.py
 
       - name: Install Qt runtime packages
         run: |
-          sudo apt-get update
-          xargs -a packaging/linux/ubuntu-24.04-runtime-packages.txt sudo apt-get install -y
-          sudo apt-get install -y xvfb
+          xargs -a packaging/linux/ubuntu-24.04-runtime-packages.txt apt-get install -y
+          apt-get install -y xvfb
 
       - name: Install project + tools
         run: |
@@ -214,6 +244,69 @@ jobs:
             exit 1
           fi
 
+      - name: Upload Linux archive for runtime validation
+        uses: actions/upload-artifact@v7
+        with:
+          name: linux-portable
+          path: AkihabaraiScore-linux-x86_64.tar.gz
+          if-no-files-found: error
+
+      - name: Upload Linux corresponding sources (tag builds)
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: actions/upload-artifact@v7
+        with:
+          name: linux-corresponding-sources
+          path: release-sources/
+          if-no-files-found: error
+
+  runtime-smoke:
+    needs: build
+    runs-on: ubuntu-26.04
+    container: ubuntu:24.04
+    permissions:
+      contents: read
+    env:
+      QT_QPA_PLATFORM: offscreen
+    steps:
+      - name: Bootstrap Ubuntu 24.04 runtime container
+        run: |
+          . /etc/os-release
+          test "$ID:$VERSION_ID" = ubuntu:24.04
+          apt-get update
+          apt-get install -y --no-install-recommends ca-certificates git python3
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          name: linux-portable
+      - name: Start the archive on a clean Ubuntu 24.04 runtime
+        run: |
+          xargs -a packaging/linux/ubuntu-24.04-runtime-packages.txt apt-get install -y --no-install-recommends
+          mkdir runtime
+          tar -xzf AkihabaraiScore-linux-x86_64.tar.gz -C runtime
+          python3 scripts/smoke_test_packaged_app.py \
+            --cwd runtime --log-dir runtime/logs --report linux-runtime-smoke.json \
+            --timeout 15 -- ./AkihabaraiScore
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: linux-ubuntu-24.04-runtime-smoke
+          path: linux-runtime-smoke.json
+          if-no-files-found: ignore
+
+  publish:
+    if: startsWith(github.ref, 'refs/tags/')
+    needs: runtime-smoke
+    runs-on: ubuntu-26.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: linux-portable
+      - uses: actions/download-artifact@v8
+        with:
+          name: linux-corresponding-sources
+          path: release-sources
       - name: Create GitHub Release (tag builds)
         if: startsWith(github.ref, 'refs/tags/')
         uses: softprops/action-gh-release@v3
