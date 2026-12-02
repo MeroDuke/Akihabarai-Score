@@ -1,12 +1,17 @@
 # 1.1.0 környezetfrissítés — végrehajtási checklist
 
 - Parent plan: [PLAN-011](synchronized_python_runtime_upgrade.md)
-- Status: végrehajtás megkezdve; baseline és dependency-probe kész
+- Status: kiadás-előkészítés; kézi átvétel elfogadva
 - Target release: `1.1.0` (Score); a webprojekt saját kiadása külön döntés
-- Created / Last reviewed: `2026-11-30`
+- Created / Last reviewed: `2026-11-30` / `2026-12-02`
 - Roadmap: [ROADMAP.md](../../ROADMAP.md)
 
 ## Release-előkészítés — 2026-12-02
+
+- Score 1.1.0: a tulajdonos a csomagot végigpróbálta és elfogadta.
+  A `ca6b886` release commiton 657 helyi teszt, Windows CI `46847541984`
+  és Linux CI `46847542072` sikeres. A kiadási dátum 2026-12-02.
+  Új teljesítménykövetelmény vagy optimalizálási feladat nem release-feltétel.
 
 - Score: `4a6d094`, Windows CI `46836523662`, Linux CI `46836523528`
   (Ubuntu 26.04 runner, 24.04 build és külön 24.04 startup). A Tier Board
@@ -22,7 +27,8 @@
 Ez a PLAN-011 végrehajtási melléklete, nem új feature vagy önálló terv.
 A checkboxok végrehajtási bizonyítékot jelentenek, nem puszta szándékot.
 Az első felmérés read-only volt; az alábbi napló már a jóváhagyott ideiglenes
-tesztkörnyezet létrehozását is tartalmazza. Törlés és deployment nem történt.
+tesztkörnyezet létrehozását is tartalmazza. A későbbi jóváhagyott
+eltávolítást és webdeployt a fenti összefoglaló rögzíti.
 
 ## Végleges helyi állapot — tulajdonosi követelmény
 

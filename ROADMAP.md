@@ -165,7 +165,8 @@ karbantartás megelőzi a korábban késő tavaszra tervezett fejlesztéseket.
   [végrehajtási checklist](plans/active/release_1_1_0_execution_checklist.md)
   tartalmazza a bizonyítékokat. A Python 3.15.2-es Score build és az Ubuntu
   24.04-es indítási próba zöld, a webes 0.1.3 stabilan fut a VM-en, a PC-n
-  egyetlen globális Python 3.15.2 maradt. A Score 1.1.0 kiadása előkészítés alatt.
+  egyetlen globális Python 3.15.2 maradt. A Score 1.1.0 kézi átvétele kész;
+  az elfogadott changelog-dátum 2026-12-02. A main-merge és a tag külön lépés.
 
 Az `1.1.0` további scope-ja nincs előre kitöltve. Új elem csak külön
 tulajdonosi elfogadással kerülhet a release-be.
