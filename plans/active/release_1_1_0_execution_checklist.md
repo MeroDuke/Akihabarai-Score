@@ -6,6 +6,19 @@
 - Created / Last reviewed: `2026-11-30`
 - Roadmap: [ROADMAP.md](../../ROADMAP.md)
 
+## Release-előkészítés — 2026-12-02
+
+- Score: `4a6d094`, Windows CI `46836523662`, Linux CI `46836523528`
+  (Ubuntu 26.04 runner, 24.04 build és külön 24.04 startup). A Tier Board
+  görgetősáv-javítását a tulajdonos kézzel elfogadta.
+- Web: `v0.1.3`, stabil deploy-manifest `f0cd64b`; a VM újraindítása után
+  a Python 3.15.2-es konténer egészséges, az API és a liveness LAN-ról válaszol.
+- PC: mindkét projekt kézzel indult a globális 3.15.2-vel. A 3.10.5 és 3.11.9
+  jóváhagyott eltávolítása sikeres; a próba-venv a Lomtárba került. A launcher
+  csak 3.15.2-t listáz; a `pip check`, 657 Score- és 6 backendteszt zöld.
+- Következő elfogadott minor scope: 1.2.0 desktop onboarding. A Score 1.1.0
+  verziómetaadatainak előkészítése nem main-merge, tag vagy publikáció.
+
 Ez a PLAN-011 végrehajtási melléklete, nem új feature vagy önálló terv.
 A checkboxok végrehajtási bizonyítékot jelentenek, nem puszta szándékot.
 Az első felmérés read-only volt; az alábbi napló már a jóváhagyott ideiglenes

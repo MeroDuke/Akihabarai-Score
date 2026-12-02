@@ -2,17 +2,21 @@
 
 A projekt fontosabb változásainak összefoglalója.
 
-## [Unreleased]
+## [1.1.0] - Unreleased
 
 ### Changed
 
-- Python 3.15 előkészítéséhez PyQt6-sip 13.13.1 és MarkupSafe 3.0.4 függőséglock;
-  a PyQt6 és Qt verziója, valamint a CI Python-baseline-ja egyelőre változatlan.
+- A Windows- és Linux-csomag Python 3.15.2-t tartalmaz; a forrásból
+  telepítés Python 3.15.x-et igényel. A PyQt6 és a Qt verziója változatlan.
+- A Linux CI Ubuntu 26.04-es runnerre váltott. A csomag továbbra is Ubuntu
+  24.04-en készül, és külön, friss 24.04-es konténerben ellenőrizzük az indulását.
 
 ### Fixed
 
 - A Tier Board átméretezésekor a kártyák nem válnak átmenetileg önálló
   ablakokká; csak a rácson belüli helyük változik.
+- A Tier Board sorai függőleges görgetősáv mellett is kitöltik a látható
+  szélességet. A képexport a teljes táblát másolja, a görgetősáv nélkül.
 
 - A Windows natív crash-supervisor a delegált gyermekfolyamatokat is követi,
   így a virtuális környezet Python-indítóján keresztül futó interpreter
