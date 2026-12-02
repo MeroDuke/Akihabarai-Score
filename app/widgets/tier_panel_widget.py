@@ -5,12 +5,10 @@ from PyQt6.QtWidgets import (
     QHBoxLayout,
     QPushButton,
     QScrollArea,
-    QStyle,
     QVBoxLayout,
 )
 
 from app.widgets.tier_board_widget import TierBoardWidget
-from app.logger import log_debug
 
 
 class TierPanelWidget(QGroupBox):
@@ -39,9 +37,7 @@ class TierPanelWidget(QGroupBox):
             Qt.ScrollBarPolicy.ScrollBarAsNeeded
         )
         self.tier_scroll_area.setWidget(self.tier_board)
-        self.tier_scroll_area.verticalScrollBar().rangeChanged.connect(
-            self._sync_vertical_scrollbar_safe_area
-        )
+        # QScrollArea already excludes the scrollbar from the board's viewport.
         self._drag_scroll_direction = 0
         self._drag_scroll_timer = QTimer(self)
         self._drag_scroll_timer.setInterval(self.DRAG_SCROLL_INTERVAL_MS)
@@ -96,27 +92,6 @@ class TierPanelWidget(QGroupBox):
         self.flip_enabled = enabled
         self.tier_board.set_flip_enabled(enabled)
         self.update_buttons_state()
-
-    def _sync_vertical_scrollbar_safe_area(
-        self,
-        minimum: int,
-        maximum: int,
-    ) -> None:
-        scrollbar_needed = maximum > minimum
-        safe_width = 0
-        if scrollbar_needed:
-            safe_width = (
-                self.style().pixelMetric(QStyle.PixelMetric.PM_ScrollBarExtent)
-                + 4
-            )
-
-        if not self.tier_board.set_scrollbar_safe_width(safe_width):
-            return
-        log_debug(
-            "tier_board",
-            "scrollbar_safe_area_changed: "
-            f"enabled={scrollbar_needed} right_margin={safe_width}",
-        )
 
     def _update_drag_auto_scroll(self, global_position: QPoint) -> None:
         viewport = self.tier_scroll_area.viewport()
