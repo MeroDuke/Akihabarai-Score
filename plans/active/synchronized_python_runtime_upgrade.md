@@ -164,6 +164,12 @@ nem bizonyított.
 
 ## Megvalósítási napló
 
+2026-12-02: a `feature/1.1.0/python315-ci` ágon a Windows/Linux build és
+a letöltésimetrika-workflow Python 3.15.2-re rögzítve. Az Actions
+python-versions manifestben a standard x64 build Windows és Ubuntu 24.04
+célra is megtalálható. Az Ubuntu runner és az alkalmazásverzió változatlan;
+az Ubuntu-váltás külön lépés, a 24.04 runtime ellenőrzésével.
+
 2026-11-30: a tulajdonos jóváhagyásával az `ed9de40` Tier Board-javítás
 és az alapjául szolgáló `80d5d50` lockfrissítés integrálva a `release/1.1.0`
 ágba. A fix commit Windows- és Linux-CI-je sikeres. A CI Python- és
