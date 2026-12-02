@@ -41,20 +41,33 @@ jobs:
           test "$ID:$VERSION_ID" = ubuntu:24.04
           apt-get update
           DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
-            binutils ca-certificates git libbz2-1.0 libffi8 liblzma5 libreadline8t64 \
+            binutils ca-certificates curl git libbz2-1.0 libffi8 liblzma5 libreadline8t64 \
             libsqlite3-0 libssl3t64 libuuid1 libzstd1 zlib1g
 
       - name: Checkout
         uses: actions/checkout@v7
 
-      - name: Set up Python
-        uses: actions/setup-python@v6
+      - name: Install Ubuntu 24.04 CPython
         env:
-          # Never reuse a Python binary cached on the 26.04 host.
-          RUNNER_TOOL_CACHE: /opt/hostedtoolcache
           AGENT_TOOLSDIRECTORY: /opt/hostedtoolcache
-        with:
-          python-version: "3.15.2"
+        run: |
+          # setup-python would reuse the 26.04 host's mounted tool cache.
+          archive=python-3.15.2-linux-24.04-x64.tar.gz
+          install_dir="$(mktemp -d)"
+          cd "$install_dir"
+          curl --fail --silent --show-error --location --retry 3 \
+            "https://github.com/actions/python-versions/releases/download/3.15.2-40340363276/$archive" \
+            --output "$archive"
+          echo "a945ca657bf4efeac7483c0c82381448d3b651a8d0e49be421c71fd53085cd01  $archive" | sha256sum --check
+          mkdir unpacked
+          tar -xzf "$archive" -C unpacked
+          cd unpacked
+          python_dir="$AGENT_TOOLSDIRECTORY/Python/3.15.2/x64"
+          export LD_LIBRARY_PATH="$python_dir/lib"
+          bash setup.sh
+          "$python_dir/bin/python" -c 'import ssl, sys; assert sys.version_info[:3] == (3, 15, 2); print(ssl.OPENSSL_VERSION)'
+          echo "$python_dir/bin" >> "$GITHUB_PATH"
+          echo "LD_LIBRARY_PATH=$LD_LIBRARY_PATH" >> "$GITHUB_ENV"
 
       - name: Validate release version metadata
         run: python scripts/validate_release_version.py
