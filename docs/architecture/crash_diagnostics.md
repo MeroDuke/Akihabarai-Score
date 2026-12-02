@@ -28,8 +28,8 @@ használja.
 
 ## Indítás és megőrzés
 
-A repository gyökeréből `py -3.11 -m app.launcher` (Windows), illetve
-`python3 -m app.launcher` (Linux, a projekt függőségeivel telepített Python)
+A repository gyökeréből `py -3.15 -m app.launcher` (Windows), illetve
+`python3.15 -m app.launcher` (Linux, a projekt függőségeivel telepített Python)
 indítja a diagnosztikai launchert. A `python -m app.main` közvetlenül a Qt
 belépési pontot futtatja, így kihagyja a launcher korai importhiba- és
 faulthandler-védelmét. A csomagolt alkalmazás belépési pontja a launcher.
