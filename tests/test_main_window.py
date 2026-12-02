@@ -1677,7 +1677,7 @@ def test_tier_copy_button_click_is_skipped_when_tier_board_is_empty(
     assert window.copy_tier_btn.isEnabled() is False
 
 
-def test_tier_copy_button_excludes_visible_scrollbar_safe_area(
+def test_tier_rows_and_copy_fill_the_viewport_with_scrollbar_visible(
     monkeypatch, qtbot, valid_profiles_config, valid_ui_config
 ):
     window = _make_window(
@@ -1703,19 +1703,18 @@ def test_tier_copy_button_excludes_visible_scrollbar_safe_area(
 
     scrollbar = window.tier_scroll_area.verticalScrollBar()
     qtbot.waitUntil(scrollbar.isVisible)
-    qtbot.waitUntil(
-        lambda: window.tier_board.root_layout.contentsMargins().right() > 0
-    )
-    safe_width = window.tier_board.root_layout.contentsMargins().right()
+    board = window.tier_board
+    viewport = window.tier_scroll_area.viewport()
+    qtbot.waitUntil(lambda: board.width() == viewport.width())
+    for index in range(board.root_layout.count()):
+        row = board.root_layout.itemAt(index).widget()
+        assert row.geometry().right() == board.contentsRect().right()
     full_pixmap = window.tier_board.grab()
-    expected_width = full_pixmap.width() - round(
-        safe_width * full_pixmap.devicePixelRatio()
-    )
 
     qtbot.mouseClick(window.copy_tier_btn, Qt.MouseButton.LeftButton)
 
     assert len(clipboard_pixmaps) == 1
-    assert clipboard_pixmaps[0].width() == expected_width
+    assert clipboard_pixmaps[0].width() == full_pixmap.width()
     assert clipboard_pixmaps[0].height() == full_pixmap.height()
     qtbot.waitUntil(
         lambda: window.copy_tier_btn.text()

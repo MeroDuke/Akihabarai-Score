@@ -91,21 +91,6 @@ def test_freehand_flip_state_only_disables_flip_action(qtbot):
     assert panel.flip_all_tier_cards_btn.isEnabled() is False
 
 
-def test_vertical_scrollbar_reserves_and_releases_card_safe_area(qtbot):
-    panel = TierPanelWidget()
-    qtbot.addWidget(panel)
-
-    panel._sync_vertical_scrollbar_safe_area(0, 100)
-
-    reserved_width = panel.tier_board.root_layout.contentsMargins().right()
-    assert reserved_width > 0
-    assert panel.tier_scroll_area.viewportMargins().right() == 0
-
-    panel._sync_vertical_scrollbar_safe_area(0, 0)
-
-    assert panel.tier_board.root_layout.contentsMargins().right() == 0
-
-
 def test_board_reflows_when_scroll_viewport_shrinks_after_wide_layout(qtbot):
     panel = TierPanelWidget()
     panel.resize(1000, 700)

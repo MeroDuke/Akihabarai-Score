@@ -952,24 +952,9 @@ class TierBoardWidget(QFrame):
         if self.current_entry is not None:
             self.current_entry.retranslate()
 
-    def set_scrollbar_safe_width(self, width: int) -> bool:
-        safe_width = max(0, width)
-        margins = self.root_layout.contentsMargins()
-        if margins.right() == safe_width:
-            return False
-
-        self.root_layout.setContentsMargins(0, 0, safe_width, 0)
-        self._refresh_all_rows()
-        self.updateGeometry()
-        return True
-
     def grab_export_pixmap(self) -> QPixmap:
-        """Capture the Tier matrix without the scrollbar-reserved safe area."""
-        pixmap = self.grab()
-        safe_width = self.root_layout.contentsMargins().right()
-        safe_width_pixels = round(safe_width * pixmap.devicePixelRatio())
-        export_width = max(1, pixmap.width() - safe_width_pixels)
-        return pixmap.copy(0, 0, export_width, pixmap.height())
+        """Capture the board itself, not the surrounding scroll area."""
+        return self.grab()
 
     def prepare_export_mode(self, enabled: bool):
         log_debug("tier_board", f"export_mode_changed: enabled={enabled}")

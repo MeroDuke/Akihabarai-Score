@@ -640,29 +640,15 @@ def test_drag_hover_highlights_only_target_tier(tier_board):
     assert tier_board.content_widgets["C"].property("dragHover") is True
 
 
-def test_scrollbar_safe_width_reduces_content_without_resizing_board(tier_board):
-    original_width = tier_board.width()
-
-    tier_board.set_scrollbar_safe_width(24)
-
-    assert tier_board.root_layout.contentsMargins().right() == 24
-    assert tier_board.width() == original_width
-
-    tier_board.set_scrollbar_safe_width(0)
-
-    assert tier_board.root_layout.contentsMargins().right() == 0
-
-
-def test_export_pixmap_excludes_scrollbar_safe_area(tier_board, monkeypatch):
+def test_export_pixmap_preserves_full_width_and_dpi(tier_board, monkeypatch):
     tier_board.resize(900, 520)
-    tier_board.set_scrollbar_safe_width(24)
     source_pixmap = QPixmap(1800, 1040)
     source_pixmap.setDevicePixelRatio(2.0)
     monkeypatch.setattr(tier_board, "grab", lambda: source_pixmap)
 
     pixmap = tier_board.grab_export_pixmap()
 
-    assert pixmap.width() == source_pixmap.width() - (24 * 2)
+    assert pixmap.width() == source_pixmap.width()
     assert pixmap.height() == source_pixmap.height()
     assert pixmap.devicePixelRatio() == 2.0
 
@@ -722,15 +708,6 @@ def test_resize_reflows_existing_cards_when_more_columns_fit(tier_board, qtbot):
     assert changes == [], "Reflow must not detach or reparent existing cards"
     assert narrow_positions == [(0, 0), (0, 1), (1, 0), (1, 1), (2, 0), (2, 1)]
     assert wide_positions == [(0, 0), (0, 1), (0, 2), (0, 3), (0, 4), (0, 5)]
-
-
-def test_scrollbar_safe_width_reduces_cards_per_row(tier_board):
-    tier_board.resize(900, 520)
-    full_width_count = tier_board._cards_per_row("C")
-
-    tier_board.set_scrollbar_safe_width(140)
-
-    assert tier_board._cards_per_row("C") < full_width_count
 
 
 def test_remove_saved_entry_removes_card_and_allows_title_to_be_added_again(tier_board, qtbot):
