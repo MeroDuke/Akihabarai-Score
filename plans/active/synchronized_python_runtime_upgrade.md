@@ -164,6 +164,11 @@ nem bizonyított.
 
 ## Megvalósítási napló
 
+2026-12-02: az `a896917` Python 3.15.2-es CI-átállás tulajdonosi
+jóváhagyással az integrációs ágba került. Feature-CI: Windows
+`46827006140`, Linux `46827006149`, letöltési metrikák `46827006065`,
+mind sikeres. Az Ubuntu runner továbbra is 24.04.
+
 2026-12-02: a `feature/1.1.0/python315-ci` ágon a Windows/Linux build és
 a letöltésimetrika-workflow Python 3.15.2-re rögzítve. Az Actions
 python-versions manifestben a standard x64 build Windows és Ubuntu 24.04
