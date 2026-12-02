@@ -43,6 +43,25 @@ def test_release_workflows_validate_and_upload_portable_packages():
     assert "Unexpected ./ root entry in Linux archive" in linux
 
 
+def test_linux_archive_must_pass_fresh_baseline_smoke_before_publish():
+    workflow = (ROOT / ".github" / "workflows" / "build-linux.yml").read_text(
+        encoding="utf-8"
+    )
+    build, remainder = workflow.split("\n  runtime-smoke:\n")
+    smoke, publish = remainder.split("\n  publish:\n")
+    for job in (build, smoke):
+        assert "runs-on: ubuntu-26.04" in job
+        assert "container: ubuntu:24.04" in job
+        assert "name: linux-portable" in job
+    assert "needs: build" in smoke
+    assert "tar -xzf AkihabaraiScore-linux-x86_64.tar.gz" in smoke
+    assert "--timeout 15 -- ./AkihabaraiScore" in smoke
+    assert "needs: runtime-smoke" in publish
+    assert "if: startsWith(github.ref, 'refs/tags/')" in publish
+    assert "action-gh-release" not in build + smoke
+    assert "action-gh-release" in publish
+
+
 def test_validator_reports_missing_release_files(tmp_path):
     errors = MODULE.validate(tmp_path, "windows")
 

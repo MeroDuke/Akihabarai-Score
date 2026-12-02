@@ -35,7 +35,8 @@ def test_linux_runtime_contract_is_explicit_and_ci_driven():
     assert "libgtk-3-0t64" in packages
     assert "libxkbcommon-x11-0" in packages
     assert "libwayland-client0" in packages
-    assert "runs-on: ubuntu-24.04" in workflow
+    assert "runs-on: ubuntu-26.04" in workflow
+    assert "container: ubuntu:24.04" in workflow
     assert "ubuntu-latest" not in workflow
     assert "ubuntu-24.04-runtime-packages.txt" in workflow
     assert "ubuntu-26.04-runtime-packages.txt" not in workflow

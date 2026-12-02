@@ -23,18 +23,36 @@ concurrency:
 
 jobs:
   build:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
+    # Keep the packaged app's glibc baseline independent of the runner image.
+    container: ubuntu:24.04
+    defaults:
+      run:
+        shell: bash
     permissions:
-      contents: write
+      contents: read
     env:
       QT_QPA_PLATFORM: offscreen
 
     steps:
+      - name: Bootstrap Ubuntu 24.04 build container
+        run: |
+          . /etc/os-release
+          test "$ID:$VERSION_ID" = ubuntu:24.04
+          apt-get update
+          DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
+            binutils ca-certificates git libbz2-1.0 libffi8 liblzma5 libreadline8t64 \
+            libsqlite3-0 libssl3t64 libuuid1 libzstd1 zlib1g
+
       - name: Checkout
         uses: actions/checkout@v7
 
       - name: Set up Python
         uses: actions/setup-python@v6
+        env:
+          # Never reuse a Python binary cached on the 26.04 host.
+          RUNNER_TOOL_CACHE: /opt/hostedtoolcache
+          AGENT_TOOLSDIRECTORY: /opt/hostedtoolcache
         with:
           python-version: "3.15.2"
 
@@ -43,9 +61,8 @@ jobs:
 
       - name: Install Qt runtime packages
         run: |
-          sudo apt-get update
-          xargs -a packaging/linux/ubuntu-24.04-runtime-packages.txt sudo apt-get install -y
-          sudo apt-get install -y xvfb
+          xargs -a packaging/linux/ubuntu-24.04-runtime-packages.txt apt-get install -y
+          apt-get install -y xvfb
 
       - name: Install project + tools
         run: |
@@ -214,6 +231,69 @@ jobs:
             exit 1
           fi
 
+      - name: Upload Linux archive for runtime validation
+        uses: actions/upload-artifact@v7
+        with:
+          name: linux-portable
+          path: AkihabaraiScore-linux-x86_64.tar.gz
+          if-no-files-found: error
+
+      - name: Upload Linux corresponding sources (tag builds)
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: actions/upload-artifact@v7
+        with:
+          name: linux-corresponding-sources
+          path: release-sources/
+          if-no-files-found: error
+
+  runtime-smoke:
+    needs: build
+    runs-on: ubuntu-26.04
+    container: ubuntu:24.04
+    permissions:
+      contents: read
+    env:
+      QT_QPA_PLATFORM: offscreen
+    steps:
+      - name: Bootstrap Ubuntu 24.04 runtime container
+        run: |
+          . /etc/os-release
+          test "$ID:$VERSION_ID" = ubuntu:24.04
+          apt-get update
+          apt-get install -y --no-install-recommends ca-certificates git python3
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          name: linux-portable
+      - name: Start the archive on a clean Ubuntu 24.04 runtime
+        run: |
+          xargs -a packaging/linux/ubuntu-24.04-runtime-packages.txt apt-get install -y --no-install-recommends
+          mkdir runtime
+          tar -xzf AkihabaraiScore-linux-x86_64.tar.gz -C runtime
+          python3 scripts/smoke_test_packaged_app.py \
+            --cwd runtime --log-dir runtime/logs --report linux-runtime-smoke.json \
+            --timeout 15 -- ./AkihabaraiScore
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: linux-ubuntu-24.04-runtime-smoke
+          path: linux-runtime-smoke.json
+          if-no-files-found: ignore
+
+  publish:
+    if: startsWith(github.ref, 'refs/tags/')
+    needs: runtime-smoke
+    runs-on: ubuntu-26.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: linux-portable
+      - uses: actions/download-artifact@v8
+        with:
+          name: linux-corresponding-sources
+          path: release-sources
       - name: Create GitHub Release (tag builds)
         if: startsWith(github.ref, 'refs/tags/')
         uses: softprops/action-gh-release@v3
