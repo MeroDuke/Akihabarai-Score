@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "akihabarai-score"
 version = "1.0.1"
-requires-python = ">=3.11"
+requires-python = ">=3.15,<3.16"
 license = "GPL-3.0-only"
 dependencies = [
   "PyQt6>=6.6.1",
