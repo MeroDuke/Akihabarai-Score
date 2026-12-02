@@ -162,7 +162,9 @@ Bizonyíték: [publikálási rekord](docs/validation/release_1_0_1_publication.m
 
 - [Desktop onboarding](plans/active/desktop_onboarding.md) — az első használatot
   segítő alkalmazáson belüli bevezetés. A usability backlogból csak ez az elem
-  került a release-be; a részletes UX-et fejlesztés előtt pontosítjuk.
+  került a release-be; a részletes UX-et fejlesztés előtt pontosítjuk. Az egyszeri
+  felajánlást és a felhasználó döntését helyben megőrizzük, indításszámlálás
+  nélkül. Ez a helyi tárolási alap első használata; a listamentés az 1.4.0-ban marad.
 
 ## 1.3.0 — Quality of Life
 

@@ -6,7 +6,7 @@
 - Type: `feature`
 - Priority: `medium`
 - Created: `2026-10-19`
-- Last reviewed: `2026-10-19`
+- Last reviewed: `2026-12-02`
 - Roadmap: [`ROADMAP.md`](../../ROADMAP.md)
 
 ## Probléma
@@ -27,6 +27,7 @@ UX-et és a bemutatott lépéseket fejlesztés előtt tulajdonosi review pontos�
 - Általános súgórendszer, minden funkció tooltipje vagy teljes UI-újratervezés.
 - Linux feliratvágások automatikus hozzácsapása a release-hez.
 - Webes onboarding.
+- Indításszámlálás, használati telemetria, Tier-lista-mentés vagy AniList-adatok tárolása.
 
 ## Jelenlegi állapot
 
@@ -42,6 +43,23 @@ program ettől nem kap automatikusan 1.2.0 célverziót.
   pontosítása tulajdonosi UX-review-val, implementáció előtt.
 - A szövegek összevetése az alkalmazás tényleges működésével és felirataival.
 - A normál használatot nem akadályozó, biztonságosan elhagyható bevezetés.
+
+### Megjelenés és helyi állapot
+
+- Ha nincs tárolt onboardingállapot, egyszer ajánljuk fel a bevezetést.
+  Ez nem jelenti azt, hogy az alkalmazást most használják először: a korábbi
+  verziók használatát nem próbáljuk visszamenőleg megállapítani.
+- A felajánlást és a felhasználó döntését jegyezzük meg, nem az indítások
+  számát. A „Most nem” vagy félbehagyás után ne jelenjen meg újra automatikusan;
+  ez nem számít befejezésnek. A befejezést és a végleges kihagyást külön
+  állapotként kezeljük. A bemutató kézzel később is elérhető marad.
+- Az állapot a felhasználónkénti helyi beállításokba kerül, a portable
+  alkalmazásmappától függetlenül. Új mappába kicsomagolt verziónál is
+  megmarad ugyanannál a felhasználónál. Nem szükséges fiók vagy hálózat.
+- Ez a közös helyi tárolás első használata, nem általános mentési funkció.
+  Az [1.4.0 Tier-lista mentése](local_tier_list_save_load.md) külön fájlokat
+  és formátumot kap; az onboardingbeállítások visszaállítása nem törölhet
+  listákat. Az adatmappa és a beállításfájl konkrét megoldása még nyitott.
 
 ## Platform- és kompatibilitási szempontok
 
@@ -63,6 +81,8 @@ igényelhet AniList-elérhetőséget az alapfolyamat bemutatásához.
 - [ ] A minimális bevezető út és megjelenési/elhagyási szabályok tulajdonosi review-ja kész.
 - [ ] A felhasználó a bevezetés alapján el tudja készíteni első értékelését és kártyáját.
 - [ ] A bevezetés elhagyása nem módosítja vagy akadályozza a normál használatot.
+- [ ] Az egyszeri felajánlás és a döntés újraindítás, illetve másik portable
+  alkalmazásmappából indítás után is megmarad; a kézi újranyitás működik.
 - [ ] A szövegek HU/EN felirattal a tényleges működést tükrözik, nem vágódnak le.
 - [ ] A releváns helyi tesztek és a teljes workflow/regressziós teszt sikeresek.
 - [ ] A releváns CI/CD workflow-k sikeresek.
@@ -77,7 +97,7 @@ kikapcsolása nem érintheti a scoringot és a meglévő workflow-kat.
 ## Nyitott kérdések
 
 - Mi legyen a bevezetés konkrét formája és kötelezően bemutatott lépéssora?
-- Mikor jelenjen meg, és hogyan lehessen később újra elérni?
+- Hol legyen a kézi újranyitás, és pontosan hogyan működjön a félbehagyott bevezetés folytatása?
 - Mely releváns specifikáció/User Guide részeket kell előbb elkészíteni?
 
 ## Döntési napló
@@ -85,6 +105,7 @@ kikapcsolása nem érintheti a scoringot és a meglévő workflow-kat.
 | Dátum | Döntés | Indoklás |
 | --- | --- | --- |
 | 2026-10-19 | Az onboarding elfogadva az `1.2.0` tartalmaként, külön tervben. | A tulajdonos csak ezt választotta ki a usability backlogból; a részletes UX még pontosítandó. |
+| 2026-12-02 | Egyszeri felajánlás, felhasználónkénti helyi állapot; nincs indításszámláló. | A korábbi használatot nem állapítjuk meg visszamenőleg. A Tier-listák mentése külön, 1.4.0-s funkció marad. |
 
 ## Megvalósítási napló
 
