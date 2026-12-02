@@ -1,13 +1,25 @@
 # Szinkronizált Python runtime-frissítés
 
 - Plan ID: `PLAN-011`
-- Status: `in-progress`
+- Status: `completed`
 - Target release: `1.1.0`
 - Type: `reliability`
 - Priority: `medium`
 - Created: `2026-09-29`
-- Last reviewed: `2026-11-30`
+- Last reviewed: `2026-12-02`
 - Roadmap: [`ROADMAP.md`](../../ROADMAP.md)
+
+## Lezárás — 2026-12-02
+
+- Score: [v1.1.0](https://github.com/MeroDuke/Akihabarai-Score/releases/tag/v1.1.0),
+  commit `7cee8fd`. 657 helyi teszt, sikeres tagelt Windows CI
+  `46877310611` és Linux CI `46877310481`, köztük Ubuntu 24.04 indítási próba.
+  A tulajdonos a publikált csomagot letöltötte, kipróbálta és elfogadta.
+- Web: stabil `v0.1.3` Python 3.15.2-vel, sikeres CI és VM-újraindítási próba.
+- PC: egyetlen globális Python 3.15.2; 3.10/3.11 eltávolítva, próba-venv
+  a Lomtárban. A Score és a web backend helyi tesztjei zöldek.
+- Nem vezettünk be új teljesítménycélt; a Linux runner 26.04, a build és a
+  referencia-indítás 24.04 maradt. A részletes bizonyítékokat a checklist őrzi.
 
 ## Probléma
 

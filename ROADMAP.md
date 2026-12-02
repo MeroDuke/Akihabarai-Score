@@ -146,30 +146,15 @@ Bizonyíték: [publikálási rekord](docs/validation/release_1_0_1_publication.m
 
 ## 1.1.0 — Quality of Life
 
-Integrációs ág: `release/1.1.0`, tulajdonosi jóváhagyással 2026-11-30-án a
-friss stabil mainből létrehozva. A fejlesztési ágak innen nyílnak és ide
-kerülnek vissza; végleges verzióemelés csak a release-előkészítés része.
-Main-merge és kiadás külön jóváhagyással történhet, most egyik sem indult.
+**Állapot: lezárva.** A [v1.1.0](https://github.com/MeroDuke/Akihabarai-Score/releases/tag/v1.1.0)
+2026-12-02-án megjelent; a publikált csomag kézi átvétele sikeres.
 
-A környezetfrissítés javasolt célablaka 2026 december–2027 január; ez nem
-merev kiadási határidő. A támogatási és kompatibilitási ellenőrzés miatt ez a
-karbantartás megelőzi a korábban késő tavaszra tervezett fejlesztéseket.
-
-### Elfogadva
-
-- [Szinkronizált Python runtime-frissítés](plans/active/synchronized_python_runtime_upgrade.md) —
-  Score, webprojekt és fejlesztői PC összehangolt frissítése; Ubuntu 26.04 CI,
-  fejlesztői eszközök bekötése és a régi helyi Pythonok ellenőrzött eltávolítása.
-  A webprojekt saját repositoryban és saját kiadásban változik.
-  A 2026-11-30-i read-only felmérés és a kapuzott
-  [végrehajtási checklist](plans/active/release_1_1_0_execution_checklist.md)
-  tartalmazza a bizonyítékokat. A Python 3.15.2-es Score build és az Ubuntu
-  24.04-es indítási próba zöld, a webes 0.1.3 stabilan fut a VM-en, a PC-n
-  egyetlen globális Python 3.15.2 maradt. A Score 1.1.0 kézi átvétele kész;
-  az elfogadott changelog-dátum 2026-12-02. A main-merge és a tag külön lépés.
-
-Az `1.1.0` további scope-ja nincs előre kitöltve. Új elem csak külön
-tulajdonosi elfogadással kerülhet a release-be.
+- [Szinkronizált Python runtime-frissítés](plans/completed/synchronized_python_runtime_upgrade.md) —
+  a Score, a webprojekt és a fejlesztői PC Python 3.15.2-re állt át.
+  A Linux-csomag Ubuntu 24.04-es ellenőrzött futtatási környezete megmaradt,
+  és a Tier Board megjelenítési hibái javítva lettek. A
+  [végrehajtási checklist](plans/completed/release_1_1_0_execution_checklist.md)
+  rögzíti az ellenőrzéseket.
 
 ## 1.2.0 — funkcióbővítő release
 

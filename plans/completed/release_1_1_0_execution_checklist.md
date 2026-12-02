@@ -1,12 +1,17 @@
 # 1.1.0 környezetfrissítés — végrehajtási checklist
 
 - Parent plan: [PLAN-011](synchronized_python_runtime_upgrade.md)
-- Status: kiadás-előkészítés; kézi átvétel elfogadva
+- Status: lezárva; a publikált 1.1.0 kézi átvétele elfogadva
 - Target release: `1.1.0` (Score); a webprojekt saját kiadása külön döntés
 - Created / Last reviewed: `2026-11-30` / `2026-12-02`
 - Roadmap: [ROADMAP.md](../../ROADMAP.md)
 
 ## Release-előkészítés — 2026-12-02
+
+A `v1.1.0` megjelent a `7cee8fd` commitról. Mindkét tagelt build sikeres,
+a tulajdonos a publikált csomagot kipróbálta és elfogadta. Az alábbi
+munkajegyzetek történeti állapotokat is őriznek; a lezárási eredmény a
+[PLAN-011](synchronized_python_runtime_upgrade.md) elején található.
 
 - Score 1.1.0: a tulajdonos a csomagot végigpróbálta és elfogadta.
   A `ca6b886` release commiton 657 helyi teszt, Windows CI `46847541984`
