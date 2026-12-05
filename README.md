@@ -1,6 +1,6 @@
 # AS release downloads
 
-Last successful observation (UTC): **2026-12-04T05:58:00.714046+00:00**
+Last successful observation (UTC): **2026-12-05T14:22:40.386928+00:00**
 
 ![Downloads](downloads.svg)
 
