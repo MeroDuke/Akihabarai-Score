@@ -4,7 +4,7 @@
 <style>text{font:14px sans-serif;fill:#222}.bg{fill:#fff}@media(prefers-color-scheme:dark){text{fill:#eee}.bg{fill:#161b22}}</style>
 <rect class="bg" width="960" height="676"/>
 <text x="60" y="28">Application downloads · observed cumulative counts</text>
-<text x="60" y="52">UTC: 2026-12-12T20:44:39.896751+00:00</text>
+<text x="60" y="52">UTC: 2026-12-13T19:56:35.718585+00:00</text>
 <path d="M60 330H900" stroke="#888" stroke-opacity=".3"/>
 <text x="8" y="335">0</text>
 <path d="M60 270H900" stroke="#888" stroke-opacity=".3"/>
@@ -28,378 +28,390 @@
 <circle cx="60" cy="90" r="4" fill="#6d64d8"><title>(&#x27;v0.23.0&#x27;, &#x27;Windows&#x27;): 2026-11-01: 4</title></circle>
 <text x="60" y="522" style="fill:#6d64d8">v0.23.0 / Windows (4)</text>
 <circle cx="60" cy="270" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-01: 1</title></circle>
-<path d="M60 270L80.4878 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="80.4878" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-02: 2</title></circle>
-<path d="M80.4878 210L100.976 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="100.976" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-03: 2</title></circle>
-<path d="M100.976 210L121.463 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="121.463" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-04: 2</title></circle>
-<path d="M121.463 210L141.951 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="141.951" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-05: 2</title></circle>
-<path d="M141.951 210L162.439 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="162.439" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-06: 2</title></circle>
-<path d="M162.439 210L182.927 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="182.927" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-07: 2</title></circle>
-<path d="M182.927 210L203.415 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="203.415" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-08: 2</title></circle>
-<path d="M203.415 210L223.902 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="223.902" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-09: 2</title></circle>
-<path d="M223.902 210L244.39 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="244.39" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-10: 2</title></circle>
-<path d="M244.39 210L264.878 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="264.878" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-11: 2</title></circle>
-<path d="M264.878 210L285.366 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="285.366" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-12: 2</title></circle>
-<path d="M285.366 210L305.854 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="305.854" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-13: 2</title></circle>
-<path d="M305.854 210L326.341 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="326.341" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-14: 2</title></circle>
-<path d="M326.341 210L346.829 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="346.829" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-15: 2</title></circle>
-<path d="M346.829 210L367.317 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="367.317" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-16: 2</title></circle>
-<path d="M367.317 210L387.805 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="387.805" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-17: 2</title></circle>
-<path d="M387.805 210L408.293 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="408.293" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-18: 2</title></circle>
-<path d="M408.293 210L428.78 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="428.78" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-19: 2</title></circle>
-<path d="M428.78 210L449.268 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="449.268" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-20: 2</title></circle>
-<path d="M449.268 210L469.756 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="469.756" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-21: 2</title></circle>
-<path d="M469.756 210L490.244 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="490.244" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-22: 2</title></circle>
-<path d="M490.244 210L510.732 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="510.732" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-23: 2</title></circle>
-<path d="M510.732 210L531.22 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="531.22" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-24: 2</title></circle>
-<path d="M531.22 210L551.707 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="551.707" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-25: 2</title></circle>
-<path d="M551.707 210L572.195 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="572.195" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-26: 2</title></circle>
-<path d="M572.195 210L592.683 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="592.683" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-27: 2</title></circle>
-<path d="M592.683 210L613.171 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="613.171" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-28: 2</title></circle>
-<path d="M613.171 210L633.659 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="633.659" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-29: 2</title></circle>
-<path d="M633.659 210L654.146 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="654.146" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-30: 2</title></circle>
-<path d="M654.146 210L674.634 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="674.634" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-12-01: 2</title></circle>
-<path d="M674.634 210L695.122 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="695.122" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-12-02: 2</title></circle>
-<path d="M695.122 210L715.61 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="715.61" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-12-03: 2</title></circle>
-<path d="M715.61 210L736.098 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="736.098" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-12-04: 2</title></circle>
-<path d="M736.098 210L756.585 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="756.585" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-12-05: 2</title></circle>
-<path d="M756.585 210L777.073 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="777.073" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-12-06: 2</title></circle>
-<path d="M777.073 210L797.561 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="797.561" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-12-07: 2</title></circle>
-<path d="M797.561 210L818.049 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="818.049" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-12-08: 2</title></circle>
-<path d="M818.049 210L838.537 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="838.537" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-12-09: 2</title></circle>
-<path d="M838.537 210L859.024 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="859.024" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-12-10: 2</title></circle>
-<path d="M859.024 210L879.512 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="879.512" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-12-11: 2</title></circle>
-<path d="M879.512 210L900 210" fill="none" stroke="#0072b2" stroke-width="2"/>
-<circle cx="900" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-12-12: 2</title></circle>
+<path d="M60 270L80 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="80" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-02: 2</title></circle>
+<path d="M80 210L100 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="100" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-03: 2</title></circle>
+<path d="M100 210L120 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="120" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-04: 2</title></circle>
+<path d="M120 210L140 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="140" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-05: 2</title></circle>
+<path d="M140 210L160 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="160" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-06: 2</title></circle>
+<path d="M160 210L180 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="180" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-07: 2</title></circle>
+<path d="M180 210L200 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="200" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-08: 2</title></circle>
+<path d="M200 210L220 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="220" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-09: 2</title></circle>
+<path d="M220 210L240 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="240" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-10: 2</title></circle>
+<path d="M240 210L260 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="260" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-11: 2</title></circle>
+<path d="M260 210L280 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="280" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-12: 2</title></circle>
+<path d="M280 210L300 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="300" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-13: 2</title></circle>
+<path d="M300 210L320 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="320" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-14: 2</title></circle>
+<path d="M320 210L340 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="340" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-15: 2</title></circle>
+<path d="M340 210L360 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="360" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-16: 2</title></circle>
+<path d="M360 210L380 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="380" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-17: 2</title></circle>
+<path d="M380 210L400 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="400" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-18: 2</title></circle>
+<path d="M400 210L420 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="420" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-19: 2</title></circle>
+<path d="M420 210L440 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="440" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-20: 2</title></circle>
+<path d="M440 210L460 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="460" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-21: 2</title></circle>
+<path d="M460 210L480 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="480" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-22: 2</title></circle>
+<path d="M480 210L500 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="500" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-23: 2</title></circle>
+<path d="M500 210L520 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="520" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-24: 2</title></circle>
+<path d="M520 210L540 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="540" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-25: 2</title></circle>
+<path d="M540 210L560 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="560" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-26: 2</title></circle>
+<path d="M560 210L580 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="580" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-27: 2</title></circle>
+<path d="M580 210L600 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="600" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-28: 2</title></circle>
+<path d="M600 210L620 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="620" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-29: 2</title></circle>
+<path d="M620 210L640 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="640" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-11-30: 2</title></circle>
+<path d="M640 210L660 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="660" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-12-01: 2</title></circle>
+<path d="M660 210L680 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="680" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-12-02: 2</title></circle>
+<path d="M680 210L700 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="700" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-12-03: 2</title></circle>
+<path d="M700 210L720 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="720" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-12-04: 2</title></circle>
+<path d="M720 210L740 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="740" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-12-05: 2</title></circle>
+<path d="M740 210L760 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="760" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-12-06: 2</title></circle>
+<path d="M760 210L780 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="780" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-12-07: 2</title></circle>
+<path d="M780 210L800 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="800" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-12-08: 2</title></circle>
+<path d="M800 210L820 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="820" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-12-09: 2</title></circle>
+<path d="M820 210L840 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="840" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-12-10: 2</title></circle>
+<path d="M840 210L860 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="860" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-12-11: 2</title></circle>
+<path d="M860 210L880 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="880" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-12-12: 2</title></circle>
+<path d="M880 210L900 210" fill="none" stroke="#0072b2" stroke-width="2"/>
+<circle cx="900" cy="210" r="4" fill="#0072b2"><title>(&#x27;v1.0.0&#x27;, &#x27;Linux&#x27;): 2026-12-13: 2</title></circle>
 <text x="60" y="545" style="fill:#0072b2">v1.0.0 / Linux (2)</text>
 <circle cx="60" cy="210" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-01: 2</title></circle>
-<path d="M60 210L80.4878 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="80.4878" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-02: 3</title></circle>
-<path d="M80.4878 150L100.976 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="100.976" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-03: 3</title></circle>
-<path d="M100.976 150L121.463 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="121.463" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-04: 3</title></circle>
-<path d="M121.463 150L141.951 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="141.951" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-05: 3</title></circle>
-<path d="M141.951 150L162.439 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="162.439" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-06: 3</title></circle>
-<path d="M162.439 150L182.927 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="182.927" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-07: 3</title></circle>
-<path d="M182.927 150L203.415 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="203.415" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-08: 3</title></circle>
-<path d="M203.415 150L223.902 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="223.902" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-09: 3</title></circle>
-<path d="M223.902 150L244.39 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="244.39" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-10: 3</title></circle>
-<path d="M244.39 150L264.878 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="264.878" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-11: 3</title></circle>
-<path d="M264.878 150L285.366 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="285.366" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-12: 3</title></circle>
-<path d="M285.366 150L305.854 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="305.854" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-13: 3</title></circle>
-<path d="M305.854 150L326.341 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="326.341" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-14: 3</title></circle>
-<path d="M326.341 150L346.829 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="346.829" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-15: 3</title></circle>
-<path d="M346.829 150L367.317 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="367.317" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-16: 3</title></circle>
-<path d="M367.317 150L387.805 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="387.805" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-17: 3</title></circle>
-<path d="M387.805 150L408.293 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="408.293" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-18: 3</title></circle>
-<path d="M408.293 150L428.78 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="428.78" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-19: 3</title></circle>
-<path d="M428.78 150L449.268 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="449.268" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-20: 3</title></circle>
-<path d="M449.268 150L469.756 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="469.756" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-21: 3</title></circle>
-<path d="M469.756 150L490.244 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="490.244" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-22: 3</title></circle>
-<path d="M490.244 150L510.732 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="510.732" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-23: 3</title></circle>
-<path d="M510.732 150L531.22 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="531.22" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-24: 3</title></circle>
-<path d="M531.22 150L551.707 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="551.707" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-25: 3</title></circle>
-<path d="M551.707 150L572.195 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="572.195" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-26: 3</title></circle>
-<path d="M572.195 150L592.683 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="592.683" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-27: 3</title></circle>
-<path d="M592.683 150L613.171 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="613.171" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-28: 3</title></circle>
-<path d="M613.171 150L633.659 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="633.659" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-29: 3</title></circle>
-<path d="M633.659 150L654.146 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="654.146" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-30: 3</title></circle>
-<path d="M654.146 150L674.634 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="674.634" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-12-01: 3</title></circle>
-<path d="M674.634 150L695.122 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="695.122" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-12-02: 3</title></circle>
-<path d="M695.122 150L715.61 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="715.61" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-12-03: 3</title></circle>
-<path d="M715.61 150L736.098 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="736.098" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-12-04: 3</title></circle>
-<path d="M736.098 150L756.585 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="756.585" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-12-05: 3</title></circle>
-<path d="M756.585 150L777.073 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="777.073" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-12-06: 3</title></circle>
-<path d="M777.073 150L797.561 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="797.561" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-12-07: 3</title></circle>
-<path d="M797.561 150L818.049 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="818.049" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-12-08: 3</title></circle>
-<path d="M818.049 150L838.537 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="838.537" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-12-09: 3</title></circle>
-<path d="M838.537 150L859.024 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="859.024" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-12-10: 3</title></circle>
-<path d="M859.024 150L879.512 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="879.512" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-12-11: 3</title></circle>
-<path d="M879.512 150L900 150" fill="none" stroke="#d55e00" stroke-width="2"/>
-<circle cx="900" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-12-12: 3</title></circle>
+<path d="M60 210L80 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="80" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-02: 3</title></circle>
+<path d="M80 150L100 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="100" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-03: 3</title></circle>
+<path d="M100 150L120 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="120" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-04: 3</title></circle>
+<path d="M120 150L140 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="140" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-05: 3</title></circle>
+<path d="M140 150L160 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="160" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-06: 3</title></circle>
+<path d="M160 150L180 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="180" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-07: 3</title></circle>
+<path d="M180 150L200 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="200" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-08: 3</title></circle>
+<path d="M200 150L220 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="220" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-09: 3</title></circle>
+<path d="M220 150L240 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="240" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-10: 3</title></circle>
+<path d="M240 150L260 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="260" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-11: 3</title></circle>
+<path d="M260 150L280 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="280" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-12: 3</title></circle>
+<path d="M280 150L300 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="300" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-13: 3</title></circle>
+<path d="M300 150L320 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="320" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-14: 3</title></circle>
+<path d="M320 150L340 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="340" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-15: 3</title></circle>
+<path d="M340 150L360 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="360" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-16: 3</title></circle>
+<path d="M360 150L380 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="380" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-17: 3</title></circle>
+<path d="M380 150L400 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="400" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-18: 3</title></circle>
+<path d="M400 150L420 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="420" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-19: 3</title></circle>
+<path d="M420 150L440 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="440" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-20: 3</title></circle>
+<path d="M440 150L460 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="460" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-21: 3</title></circle>
+<path d="M460 150L480 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="480" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-22: 3</title></circle>
+<path d="M480 150L500 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="500" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-23: 3</title></circle>
+<path d="M500 150L520 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="520" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-24: 3</title></circle>
+<path d="M520 150L540 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="540" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-25: 3</title></circle>
+<path d="M540 150L560 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="560" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-26: 3</title></circle>
+<path d="M560 150L580 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="580" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-27: 3</title></circle>
+<path d="M580 150L600 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="600" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-28: 3</title></circle>
+<path d="M600 150L620 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="620" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-29: 3</title></circle>
+<path d="M620 150L640 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="640" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-11-30: 3</title></circle>
+<path d="M640 150L660 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="660" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-12-01: 3</title></circle>
+<path d="M660 150L680 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="680" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-12-02: 3</title></circle>
+<path d="M680 150L700 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="700" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-12-03: 3</title></circle>
+<path d="M700 150L720 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="720" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-12-04: 3</title></circle>
+<path d="M720 150L740 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="740" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-12-05: 3</title></circle>
+<path d="M740 150L760 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="760" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-12-06: 3</title></circle>
+<path d="M760 150L780 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="780" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-12-07: 3</title></circle>
+<path d="M780 150L800 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="800" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-12-08: 3</title></circle>
+<path d="M800 150L820 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="820" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-12-09: 3</title></circle>
+<path d="M820 150L840 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="840" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-12-10: 3</title></circle>
+<path d="M840 150L860 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="860" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-12-11: 3</title></circle>
+<path d="M860 150L880 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="880" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-12-12: 3</title></circle>
+<path d="M880 150L900 150" fill="none" stroke="#d55e00" stroke-width="2"/>
+<circle cx="900" cy="150" r="4" fill="#d55e00"><title>(&#x27;v1.0.0&#x27;, &#x27;Windows&#x27;): 2026-12-13: 3</title></circle>
 <text x="60" y="568" style="fill:#d55e00">v1.0.0 / Windows (3)</text>
-<circle cx="80.4878" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-02: 1</title></circle>
-<path d="M80.4878 270L100.976 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="100.976" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-03: 1</title></circle>
-<path d="M100.976 270L121.463 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="121.463" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-04: 1</title></circle>
-<path d="M121.463 270L141.951 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="141.951" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-05: 1</title></circle>
-<path d="M141.951 270L162.439 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="162.439" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-06: 1</title></circle>
-<path d="M162.439 270L182.927 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="182.927" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-07: 1</title></circle>
-<path d="M182.927 270L203.415 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="203.415" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-08: 1</title></circle>
-<path d="M203.415 270L223.902 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="223.902" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-09: 1</title></circle>
-<path d="M223.902 270L244.39 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="244.39" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-10: 1</title></circle>
-<path d="M244.39 270L264.878 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="264.878" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-11: 1</title></circle>
-<path d="M264.878 270L285.366 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="285.366" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-12: 1</title></circle>
-<path d="M285.366 270L305.854 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="305.854" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-13: 1</title></circle>
-<path d="M305.854 270L326.341 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="326.341" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-14: 1</title></circle>
-<path d="M326.341 270L346.829 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="346.829" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-15: 1</title></circle>
-<path d="M346.829 270L367.317 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="367.317" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-16: 1</title></circle>
-<path d="M367.317 270L387.805 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="387.805" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-17: 1</title></circle>
-<path d="M387.805 270L408.293 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="408.293" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-18: 1</title></circle>
-<path d="M408.293 270L428.78 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="428.78" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-19: 1</title></circle>
-<path d="M428.78 270L449.268 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="449.268" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-20: 1</title></circle>
-<path d="M449.268 270L469.756 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="469.756" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-21: 1</title></circle>
-<path d="M469.756 270L490.244 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="490.244" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-22: 1</title></circle>
-<path d="M490.244 270L510.732 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="510.732" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-23: 1</title></circle>
-<path d="M510.732 270L531.22 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="531.22" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-24: 1</title></circle>
-<path d="M531.22 270L551.707 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="551.707" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-25: 1</title></circle>
-<path d="M551.707 270L572.195 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="572.195" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-26: 1</title></circle>
-<path d="M572.195 270L592.683 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="592.683" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-27: 1</title></circle>
-<path d="M592.683 270L613.171 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="613.171" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-28: 1</title></circle>
-<path d="M613.171 270L633.659 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="633.659" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-29: 1</title></circle>
-<path d="M633.659 270L654.146 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="654.146" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-30: 1</title></circle>
-<path d="M654.146 270L674.634 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="674.634" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-12-01: 1</title></circle>
-<path d="M674.634 270L695.122 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="695.122" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-12-02: 1</title></circle>
-<path d="M695.122 270L715.61 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="715.61" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-12-03: 1</title></circle>
-<path d="M715.61 270L736.098 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="736.098" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-12-04: 1</title></circle>
-<path d="M736.098 270L756.585 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="756.585" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-12-05: 1</title></circle>
-<path d="M756.585 270L777.073 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="777.073" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-12-06: 1</title></circle>
-<path d="M777.073 270L797.561 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="797.561" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-12-07: 1</title></circle>
-<path d="M797.561 270L818.049 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="818.049" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-12-08: 1</title></circle>
-<path d="M818.049 270L838.537 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="838.537" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-12-09: 1</title></circle>
-<path d="M838.537 270L859.024 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="859.024" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-12-10: 1</title></circle>
-<path d="M859.024 270L879.512 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="879.512" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-12-11: 1</title></circle>
-<path d="M879.512 270L900 270" fill="none" stroke="#009e73" stroke-width="2"/>
-<circle cx="900" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-12-12: 1</title></circle>
+<circle cx="80" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-02: 1</title></circle>
+<path d="M80 270L100 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="100" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-03: 1</title></circle>
+<path d="M100 270L120 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="120" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-04: 1</title></circle>
+<path d="M120 270L140 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="140" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-05: 1</title></circle>
+<path d="M140 270L160 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="160" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-06: 1</title></circle>
+<path d="M160 270L180 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="180" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-07: 1</title></circle>
+<path d="M180 270L200 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="200" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-08: 1</title></circle>
+<path d="M200 270L220 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="220" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-09: 1</title></circle>
+<path d="M220 270L240 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="240" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-10: 1</title></circle>
+<path d="M240 270L260 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="260" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-11: 1</title></circle>
+<path d="M260 270L280 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="280" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-12: 1</title></circle>
+<path d="M280 270L300 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="300" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-13: 1</title></circle>
+<path d="M300 270L320 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="320" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-14: 1</title></circle>
+<path d="M320 270L340 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="340" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-15: 1</title></circle>
+<path d="M340 270L360 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="360" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-16: 1</title></circle>
+<path d="M360 270L380 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="380" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-17: 1</title></circle>
+<path d="M380 270L400 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="400" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-18: 1</title></circle>
+<path d="M400 270L420 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="420" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-19: 1</title></circle>
+<path d="M420 270L440 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="440" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-20: 1</title></circle>
+<path d="M440 270L460 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="460" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-21: 1</title></circle>
+<path d="M460 270L480 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="480" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-22: 1</title></circle>
+<path d="M480 270L500 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="500" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-23: 1</title></circle>
+<path d="M500 270L520 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="520" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-24: 1</title></circle>
+<path d="M520 270L540 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="540" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-25: 1</title></circle>
+<path d="M540 270L560 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="560" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-26: 1</title></circle>
+<path d="M560 270L580 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="580" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-27: 1</title></circle>
+<path d="M580 270L600 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="600" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-28: 1</title></circle>
+<path d="M600 270L620 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="620" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-29: 1</title></circle>
+<path d="M620 270L640 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="640" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-11-30: 1</title></circle>
+<path d="M640 270L660 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="660" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-12-01: 1</title></circle>
+<path d="M660 270L680 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="680" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-12-02: 1</title></circle>
+<path d="M680 270L700 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="700" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-12-03: 1</title></circle>
+<path d="M700 270L720 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="720" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-12-04: 1</title></circle>
+<path d="M720 270L740 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="740" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-12-05: 1</title></circle>
+<path d="M740 270L760 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="760" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-12-06: 1</title></circle>
+<path d="M760 270L780 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="780" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-12-07: 1</title></circle>
+<path d="M780 270L800 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="800" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-12-08: 1</title></circle>
+<path d="M800 270L820 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="820" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-12-09: 1</title></circle>
+<path d="M820 270L840 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="840" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-12-10: 1</title></circle>
+<path d="M840 270L860 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="860" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-12-11: 1</title></circle>
+<path d="M860 270L880 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="880" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-12-12: 1</title></circle>
+<path d="M880 270L900 270" fill="none" stroke="#009e73" stroke-width="2"/>
+<circle cx="900" cy="270" r="4" fill="#009e73"><title>(&#x27;v1.0.1&#x27;, &#x27;Linux&#x27;): 2026-12-13: 1</title></circle>
 <text x="60" y="591" style="fill:#009e73">v1.0.1 / Linux (1)</text>
-<circle cx="80.4878" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-02: 2</title></circle>
-<path d="M80.4878 210L100.976 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="100.976" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-03: 2</title></circle>
-<path d="M100.976 210L121.463 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="121.463" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-04: 2</title></circle>
-<path d="M121.463 210L141.951 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="141.951" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-05: 2</title></circle>
-<path d="M141.951 210L162.439 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="162.439" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-06: 2</title></circle>
-<path d="M162.439 210L182.927 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="182.927" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-07: 2</title></circle>
-<path d="M182.927 210L203.415 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="203.415" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-08: 2</title></circle>
-<path d="M203.415 210L223.902 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="223.902" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-09: 2</title></circle>
-<path d="M223.902 210L244.39 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="244.39" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-10: 2</title></circle>
-<path d="M244.39 210L264.878 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="264.878" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-11: 2</title></circle>
-<path d="M264.878 210L285.366 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="285.366" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-12: 2</title></circle>
-<path d="M285.366 210L305.854 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="305.854" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-13: 2</title></circle>
-<path d="M305.854 210L326.341 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="326.341" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-14: 2</title></circle>
-<path d="M326.341 210L346.829 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="346.829" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-15: 2</title></circle>
-<path d="M346.829 210L367.317 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="367.317" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-16: 2</title></circle>
-<path d="M367.317 210L387.805 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="387.805" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-17: 2</title></circle>
-<path d="M387.805 210L408.293 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="408.293" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-18: 2</title></circle>
-<path d="M408.293 210L428.78 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="428.78" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-19: 2</title></circle>
-<path d="M428.78 210L449.268 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="449.268" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-20: 2</title></circle>
-<path d="M449.268 210L469.756 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="469.756" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-21: 2</title></circle>
-<path d="M469.756 210L490.244 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="490.244" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-22: 2</title></circle>
-<path d="M490.244 210L510.732 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="510.732" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-23: 2</title></circle>
-<path d="M510.732 210L531.22 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="531.22" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-24: 2</title></circle>
-<path d="M531.22 210L551.707 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="551.707" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-25: 2</title></circle>
-<path d="M551.707 210L572.195 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="572.195" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-26: 2</title></circle>
-<path d="M572.195 210L592.683 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="592.683" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-27: 2</title></circle>
-<path d="M592.683 210L613.171 90" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="613.171" cy="90" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-28: 4</title></circle>
-<path d="M613.171 90L633.659 90" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="633.659" cy="90" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-29: 4</title></circle>
-<path d="M633.659 90L654.146 90" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="654.146" cy="90" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-30: 4</title></circle>
-<path d="M654.146 90L674.634 90" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="674.634" cy="90" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-12-01: 4</title></circle>
-<path d="M674.634 90L695.122 90" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="695.122" cy="90" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-12-02: 4</title></circle>
-<path d="M695.122 90L715.61 90" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="715.61" cy="90" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-12-03: 4</title></circle>
-<path d="M715.61 90L736.098 90" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="736.098" cy="90" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-12-04: 4</title></circle>
-<path d="M736.098 90L756.585 90" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="756.585" cy="90" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-12-05: 4</title></circle>
-<path d="M756.585 90L777.073 90" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="777.073" cy="90" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-12-06: 4</title></circle>
-<path d="M777.073 90L797.561 90" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="797.561" cy="90" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-12-07: 4</title></circle>
-<path d="M797.561 90L818.049 90" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="818.049" cy="90" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-12-08: 4</title></circle>
-<path d="M818.049 90L838.537 90" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="838.537" cy="90" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-12-09: 4</title></circle>
-<path d="M838.537 90L859.024 90" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="859.024" cy="90" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-12-10: 4</title></circle>
-<path d="M859.024 90L879.512 90" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="879.512" cy="90" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-12-11: 4</title></circle>
-<path d="M879.512 90L900 90" fill="none" stroke="#cc79a7" stroke-width="2"/>
-<circle cx="900" cy="90" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-12-12: 4</title></circle>
+<circle cx="80" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-02: 2</title></circle>
+<path d="M80 210L100 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="100" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-03: 2</title></circle>
+<path d="M100 210L120 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="120" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-04: 2</title></circle>
+<path d="M120 210L140 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="140" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-05: 2</title></circle>
+<path d="M140 210L160 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="160" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-06: 2</title></circle>
+<path d="M160 210L180 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="180" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-07: 2</title></circle>
+<path d="M180 210L200 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="200" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-08: 2</title></circle>
+<path d="M200 210L220 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="220" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-09: 2</title></circle>
+<path d="M220 210L240 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="240" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-10: 2</title></circle>
+<path d="M240 210L260 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="260" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-11: 2</title></circle>
+<path d="M260 210L280 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="280" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-12: 2</title></circle>
+<path d="M280 210L300 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="300" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-13: 2</title></circle>
+<path d="M300 210L320 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="320" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-14: 2</title></circle>
+<path d="M320 210L340 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="340" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-15: 2</title></circle>
+<path d="M340 210L360 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="360" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-16: 2</title></circle>
+<path d="M360 210L380 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="380" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-17: 2</title></circle>
+<path d="M380 210L400 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="400" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-18: 2</title></circle>
+<path d="M400 210L420 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="420" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-19: 2</title></circle>
+<path d="M420 210L440 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="440" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-20: 2</title></circle>
+<path d="M440 210L460 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="460" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-21: 2</title></circle>
+<path d="M460 210L480 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="480" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-22: 2</title></circle>
+<path d="M480 210L500 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="500" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-23: 2</title></circle>
+<path d="M500 210L520 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="520" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-24: 2</title></circle>
+<path d="M520 210L540 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="540" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-25: 2</title></circle>
+<path d="M540 210L560 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="560" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-26: 2</title></circle>
+<path d="M560 210L580 210" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="580" cy="210" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-27: 2</title></circle>
+<path d="M580 210L600 90" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="600" cy="90" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-28: 4</title></circle>
+<path d="M600 90L620 90" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="620" cy="90" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-29: 4</title></circle>
+<path d="M620 90L640 90" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="640" cy="90" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-11-30: 4</title></circle>
+<path d="M640 90L660 90" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="660" cy="90" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-12-01: 4</title></circle>
+<path d="M660 90L680 90" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="680" cy="90" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-12-02: 4</title></circle>
+<path d="M680 90L700 90" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="700" cy="90" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-12-03: 4</title></circle>
+<path d="M700 90L720 90" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="720" cy="90" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-12-04: 4</title></circle>
+<path d="M720 90L740 90" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="740" cy="90" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-12-05: 4</title></circle>
+<path d="M740 90L760 90" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="760" cy="90" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-12-06: 4</title></circle>
+<path d="M760 90L780 90" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="780" cy="90" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-12-07: 4</title></circle>
+<path d="M780 90L800 90" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="800" cy="90" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-12-08: 4</title></circle>
+<path d="M800 90L820 90" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="820" cy="90" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-12-09: 4</title></circle>
+<path d="M820 90L840 90" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="840" cy="90" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-12-10: 4</title></circle>
+<path d="M840 90L860 90" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="860" cy="90" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-12-11: 4</title></circle>
+<path d="M860 90L880 90" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="880" cy="90" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-12-12: 4</title></circle>
+<path d="M880 90L900 90" fill="none" stroke="#cc79a7" stroke-width="2"/>
+<circle cx="900" cy="90" r="4" fill="#cc79a7"><title>(&#x27;v1.0.1&#x27;, &#x27;Windows&#x27;): 2026-12-13: 4</title></circle>
 <text x="60" y="614" style="fill:#cc79a7">v1.0.1 / Windows (4)</text>
-<circle cx="715.61" cy="270" r="4" fill="#967000"><title>(&#x27;v1.1.0&#x27;, &#x27;Linux&#x27;): 2026-12-03: 1</title></circle>
-<path d="M715.61 270L736.098 270" fill="none" stroke="#967000" stroke-width="2"/>
-<circle cx="736.098" cy="270" r="4" fill="#967000"><title>(&#x27;v1.1.0&#x27;, &#x27;Linux&#x27;): 2026-12-04: 1</title></circle>
-<path d="M736.098 270L756.585 270" fill="none" stroke="#967000" stroke-width="2"/>
-<circle cx="756.585" cy="270" r="4" fill="#967000"><title>(&#x27;v1.1.0&#x27;, &#x27;Linux&#x27;): 2026-12-05: 1</title></circle>
-<path d="M756.585 270L777.073 270" fill="none" stroke="#967000" stroke-width="2"/>
-<circle cx="777.073" cy="270" r="4" fill="#967000"><title>(&#x27;v1.1.0&#x27;, &#x27;Linux&#x27;): 2026-12-06: 1</title></circle>
-<path d="M777.073 270L797.561 270" fill="none" stroke="#967000" stroke-width="2"/>
-<circle cx="797.561" cy="270" r="4" fill="#967000"><title>(&#x27;v1.1.0&#x27;, &#x27;Linux&#x27;): 2026-12-07: 1</title></circle>
-<path d="M797.561 270L818.049 270" fill="none" stroke="#967000" stroke-width="2"/>
-<circle cx="818.049" cy="270" r="4" fill="#967000"><title>(&#x27;v1.1.0&#x27;, &#x27;Linux&#x27;): 2026-12-08: 1</title></circle>
-<path d="M818.049 270L838.537 270" fill="none" stroke="#967000" stroke-width="2"/>
-<circle cx="838.537" cy="270" r="4" fill="#967000"><title>(&#x27;v1.1.0&#x27;, &#x27;Linux&#x27;): 2026-12-09: 1</title></circle>
-<path d="M838.537 270L859.024 270" fill="none" stroke="#967000" stroke-width="2"/>
-<circle cx="859.024" cy="270" r="4" fill="#967000"><title>(&#x27;v1.1.0&#x27;, &#x27;Linux&#x27;): 2026-12-10: 1</title></circle>
-<path d="M859.024 270L879.512 270" fill="none" stroke="#967000" stroke-width="2"/>
-<circle cx="879.512" cy="270" r="4" fill="#967000"><title>(&#x27;v1.1.0&#x27;, &#x27;Linux&#x27;): 2026-12-11: 1</title></circle>
-<path d="M879.512 270L900 270" fill="none" stroke="#967000" stroke-width="2"/>
-<circle cx="900" cy="270" r="4" fill="#967000"><title>(&#x27;v1.1.0&#x27;, &#x27;Linux&#x27;): 2026-12-12: 1</title></circle>
+<circle cx="700" cy="270" r="4" fill="#967000"><title>(&#x27;v1.1.0&#x27;, &#x27;Linux&#x27;): 2026-12-03: 1</title></circle>
+<path d="M700 270L720 270" fill="none" stroke="#967000" stroke-width="2"/>
+<circle cx="720" cy="270" r="4" fill="#967000"><title>(&#x27;v1.1.0&#x27;, &#x27;Linux&#x27;): 2026-12-04: 1</title></circle>
+<path d="M720 270L740 270" fill="none" stroke="#967000" stroke-width="2"/>
+<circle cx="740" cy="270" r="4" fill="#967000"><title>(&#x27;v1.1.0&#x27;, &#x27;Linux&#x27;): 2026-12-05: 1</title></circle>
+<path d="M740 270L760 270" fill="none" stroke="#967000" stroke-width="2"/>
+<circle cx="760" cy="270" r="4" fill="#967000"><title>(&#x27;v1.1.0&#x27;, &#x27;Linux&#x27;): 2026-12-06: 1</title></circle>
+<path d="M760 270L780 270" fill="none" stroke="#967000" stroke-width="2"/>
+<circle cx="780" cy="270" r="4" fill="#967000"><title>(&#x27;v1.1.0&#x27;, &#x27;Linux&#x27;): 2026-12-07: 1</title></circle>
+<path d="M780 270L800 270" fill="none" stroke="#967000" stroke-width="2"/>
+<circle cx="800" cy="270" r="4" fill="#967000"><title>(&#x27;v1.1.0&#x27;, &#x27;Linux&#x27;): 2026-12-08: 1</title></circle>
+<path d="M800 270L820 270" fill="none" stroke="#967000" stroke-width="2"/>
+<circle cx="820" cy="270" r="4" fill="#967000"><title>(&#x27;v1.1.0&#x27;, &#x27;Linux&#x27;): 2026-12-09: 1</title></circle>
+<path d="M820 270L840 270" fill="none" stroke="#967000" stroke-width="2"/>
+<circle cx="840" cy="270" r="4" fill="#967000"><title>(&#x27;v1.1.0&#x27;, &#x27;Linux&#x27;): 2026-12-10: 1</title></circle>
+<path d="M840 270L860 270" fill="none" stroke="#967000" stroke-width="2"/>
+<circle cx="860" cy="270" r="4" fill="#967000"><title>(&#x27;v1.1.0&#x27;, &#x27;Linux&#x27;): 2026-12-11: 1</title></circle>
+<path d="M860 270L880 270" fill="none" stroke="#967000" stroke-width="2"/>
+<circle cx="880" cy="270" r="4" fill="#967000"><title>(&#x27;v1.1.0&#x27;, &#x27;Linux&#x27;): 2026-12-12: 1</title></circle>
+<path d="M880 270L900 270" fill="none" stroke="#967000" stroke-width="2"/>
+<circle cx="900" cy="270" r="4" fill="#967000"><title>(&#x27;v1.1.0&#x27;, &#x27;Linux&#x27;): 2026-12-13: 1</title></circle>
 <text x="60" y="637" style="fill:#967000">v1.1.0 / Linux (1)</text>
-<circle cx="715.61" cy="210" r="4" fill="#6d64d8"><title>(&#x27;v1.1.0&#x27;, &#x27;Windows&#x27;): 2026-12-03: 2</title></circle>
-<path d="M715.61 210L736.098 210" fill="none" stroke="#6d64d8" stroke-width="2"/>
-<circle cx="736.098" cy="210" r="4" fill="#6d64d8"><title>(&#x27;v1.1.0&#x27;, &#x27;Windows&#x27;): 2026-12-04: 2</title></circle>
-<path d="M736.098 210L756.585 210" fill="none" stroke="#6d64d8" stroke-width="2"/>
-<circle cx="756.585" cy="210" r="4" fill="#6d64d8"><title>(&#x27;v1.1.0&#x27;, &#x27;Windows&#x27;): 2026-12-05: 2</title></circle>
-<path d="M756.585 210L777.073 210" fill="none" stroke="#6d64d8" stroke-width="2"/>
-<circle cx="777.073" cy="210" r="4" fill="#6d64d8"><title>(&#x27;v1.1.0&#x27;, &#x27;Windows&#x27;): 2026-12-06: 2</title></circle>
-<path d="M777.073 210L797.561 210" fill="none" stroke="#6d64d8" stroke-width="2"/>
-<circle cx="797.561" cy="210" r="4" fill="#6d64d8"><title>(&#x27;v1.1.0&#x27;, &#x27;Windows&#x27;): 2026-12-07: 2</title></circle>
-<path d="M797.561 210L818.049 210" fill="none" stroke="#6d64d8" stroke-width="2"/>
-<circle cx="818.049" cy="210" r="4" fill="#6d64d8"><title>(&#x27;v1.1.0&#x27;, &#x27;Windows&#x27;): 2026-12-08: 2</title></circle>
-<path d="M818.049 210L838.537 210" fill="none" stroke="#6d64d8" stroke-width="2"/>
-<circle cx="838.537" cy="210" r="4" fill="#6d64d8"><title>(&#x27;v1.1.0&#x27;, &#x27;Windows&#x27;): 2026-12-09: 2</title></circle>
-<path d="M838.537 210L859.024 210" fill="none" stroke="#6d64d8" stroke-width="2"/>
-<circle cx="859.024" cy="210" r="4" fill="#6d64d8"><title>(&#x27;v1.1.0&#x27;, &#x27;Windows&#x27;): 2026-12-10: 2</title></circle>
-<path d="M859.024 210L879.512 210" fill="none" stroke="#6d64d8" stroke-width="2"/>
-<circle cx="879.512" cy="210" r="4" fill="#6d64d8"><title>(&#x27;v1.1.0&#x27;, &#x27;Windows&#x27;): 2026-12-11: 2</title></circle>
-<path d="M879.512 210L900 210" fill="none" stroke="#6d64d8" stroke-width="2"/>
-<circle cx="900" cy="210" r="4" fill="#6d64d8"><title>(&#x27;v1.1.0&#x27;, &#x27;Windows&#x27;): 2026-12-12: 2</title></circle>
+<circle cx="700" cy="210" r="4" fill="#6d64d8"><title>(&#x27;v1.1.0&#x27;, &#x27;Windows&#x27;): 2026-12-03: 2</title></circle>
+<path d="M700 210L720 210" fill="none" stroke="#6d64d8" stroke-width="2"/>
+<circle cx="720" cy="210" r="4" fill="#6d64d8"><title>(&#x27;v1.1.0&#x27;, &#x27;Windows&#x27;): 2026-12-04: 2</title></circle>
+<path d="M720 210L740 210" fill="none" stroke="#6d64d8" stroke-width="2"/>
+<circle cx="740" cy="210" r="4" fill="#6d64d8"><title>(&#x27;v1.1.0&#x27;, &#x27;Windows&#x27;): 2026-12-05: 2</title></circle>
+<path d="M740 210L760 210" fill="none" stroke="#6d64d8" stroke-width="2"/>
+<circle cx="760" cy="210" r="4" fill="#6d64d8"><title>(&#x27;v1.1.0&#x27;, &#x27;Windows&#x27;): 2026-12-06: 2</title></circle>
+<path d="M760 210L780 210" fill="none" stroke="#6d64d8" stroke-width="2"/>
+<circle cx="780" cy="210" r="4" fill="#6d64d8"><title>(&#x27;v1.1.0&#x27;, &#x27;Windows&#x27;): 2026-12-07: 2</title></circle>
+<path d="M780 210L800 210" fill="none" stroke="#6d64d8" stroke-width="2"/>
+<circle cx="800" cy="210" r="4" fill="#6d64d8"><title>(&#x27;v1.1.0&#x27;, &#x27;Windows&#x27;): 2026-12-08: 2</title></circle>
+<path d="M800 210L820 210" fill="none" stroke="#6d64d8" stroke-width="2"/>
+<circle cx="820" cy="210" r="4" fill="#6d64d8"><title>(&#x27;v1.1.0&#x27;, &#x27;Windows&#x27;): 2026-12-09: 2</title></circle>
+<path d="M820 210L840 210" fill="none" stroke="#6d64d8" stroke-width="2"/>
+<circle cx="840" cy="210" r="4" fill="#6d64d8"><title>(&#x27;v1.1.0&#x27;, &#x27;Windows&#x27;): 2026-12-10: 2</title></circle>
+<path d="M840 210L860 210" fill="none" stroke="#6d64d8" stroke-width="2"/>
+<circle cx="860" cy="210" r="4" fill="#6d64d8"><title>(&#x27;v1.1.0&#x27;, &#x27;Windows&#x27;): 2026-12-11: 2</title></circle>
+<path d="M860 210L880 210" fill="none" stroke="#6d64d8" stroke-width="2"/>
+<circle cx="880" cy="210" r="4" fill="#6d64d8"><title>(&#x27;v1.1.0&#x27;, &#x27;Windows&#x27;): 2026-12-12: 2</title></circle>
+<path d="M880 210L900 210" fill="none" stroke="#6d64d8" stroke-width="2"/>
+<circle cx="900" cy="210" r="4" fill="#6d64d8"><title>(&#x27;v1.1.0&#x27;, &#x27;Windows&#x27;): 2026-12-13: 2</title></circle>
 <text x="60" y="660" style="fill:#6d64d8">v1.1.0 / Windows (2)</text>
 <text x="60" y="355">2026-11-01</text>
-<text x="800" y="355">2026-12-12</text>
+<text x="800" y="355">2026-12-13</text>
 <text x="60" y="380">No interpolation across gaps; own and automated downloads may be included.</text>
 </svg>
