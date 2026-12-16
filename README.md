@@ -1,6 +1,6 @@
 # AS release downloads
 
-Last successful observation (UTC): **2026-12-14T22:39:41.586220+00:00**
+Last successful observation (UTC): **2026-12-16T01:11:58.141848+00:00**
 
 ![Downloads](downloads.svg)
 
@@ -33,3 +33,4 @@ On API failure the last successful dated report remains unchanged; check its dat
 - 2026-11-02: New asset: v1.0.1 / AkihabaraiScore-windows.zip / id 698956820
 - 2026-12-03: New asset: v1.1.0 / AkihabaraiScore-linux-x86_64.tar.gz / id 822077285
 - 2026-12-03: New asset: v1.1.0 / AkihabaraiScore-windows.zip / id 822086847
+- 2026-12-16: 1 missing day(s) since 2026-12-14
